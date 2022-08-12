@@ -18,7 +18,7 @@ If you *are* concerned about the appearance and layout of the physical page, the
 
 [WordGrinder](http://cowlark.com/wordgrinder/index.html) is a minimal distraction-free word processor, it is intentionally very sparse. Conversely, WordPerfect contains many, many powerful features, offering minute control over every aspect of your document.
 
-Many professional writers report that they find themselves unable to resist fiddling with styles and fonts rather than getting words on the page. If that sounds like you, then WordGrinder might be what you're looking for.
+Many professional writers report that they find themselves unable to resist tinkering with styles and fonts rather than getting words on the page. If that sounds like you, then WordGrinder might be what you're looking for.
 
 ##### LibreOffice Writer / Google Docs / Microsoft Word
 
