@@ -6,7 +6,7 @@ The first thing you need to know is the menu is opened with <kbd>Alt</kbd>+<kbd>
 
 This highlights the menu bar, and you can select the menu you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the first letter of the menu item.
 
-There are many standard shortcuts in WordPerfect that work in most screens. In general, <kbd>F7</kbd> means *exit*, <kbd>F1</kbd> means *cancel*, and <kbd>F10</kbd> means *save*. You will learn more as you get familiar with the application.
+There are many standard shortcuts in WordPerfect that work in most screens. In general, <kbd>F7</kbd> means *exit*, <kbd>F1</kbd> means *cancel*, and <kbd>F10</kbd> means *save*.
 
 # Getting Help
 
