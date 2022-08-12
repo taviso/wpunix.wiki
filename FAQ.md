@@ -16,7 +16,7 @@ If you *are* concerned about the appearance and layout of the physical page, the
 
 ##### WordGrinder
 
-[WordGrinder](http://cowlark.com/wordgrinder/index.html) is a minimal distraction-free word processor, it is intentionally very sparse. Conversely, WordPerfect contains many powerful features, offering minute control over every aspect of your document.
+[WordGrinder](http://cowlark.com/wordgrinder/index.html) is a minimal distraction-free word processor, it is intentionally very sparse. Conversely, WordPerfect contains many, many powerful features, offering minute control over every aspect of your document.
 
 Many professional writers report that they find themselves fiddling with styles and fonts rather than getting words on the page. If that sounds like you, then WordGrinder might be what you're looking for.
 
