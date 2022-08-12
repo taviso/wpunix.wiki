@@ -18,7 +18,7 @@ You can press the <kbd>F3</kbd> key at any time to open the online help. This wo
 
 You can navigate around your document using <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd>.
 
-If you want to move around more efficiently, pressing <kbd>Home</kbd> following by any direction moves to the edge of the screen in that direction. Pressing <kbd>Home</kbd><kbd>Home</kbd> followed by any direction moves to the edge of the document in that direction.
+Pressing <kbd>Home</kbd> following by any direction moves to the edge of the screen in that direction. Pressing <kbd>Home</kbd><kbd>Home</kbd> followed by any direction moves to the edge of the document in that direction.
 
 # Searching
 
