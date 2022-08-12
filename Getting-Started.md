@@ -12,6 +12,8 @@ There are many standard shortcuts in WordPerfect that work in most screens. In g
 
 You can press the <kbd>F3</kbd> key at any time to open the online help. This works in most places, and will generally give you context relevant information.
 
+> Tip: Pressing <kbd>F3</kbd><kbd>F3</kbd><kbd>F3</kbd> (three times!) will bring you to the about dialog!
+
 # Moving Around
 
 You can navigate around your document using <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd>.
