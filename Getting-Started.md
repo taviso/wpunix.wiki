@@ -40,7 +40,7 @@ WordPerfect uses invisible codes to format your document, similar to HTML tags. 
 
 ## Blocks
 
-You can select passages of text with blocks, then move, copy, format or erase it. To start a block, use <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F4</kbd>, or select it from the *Edit* menu.
+You can select passages of text with blocks, then move, copy, format or erase them. To start a block, use <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F4</kbd>, or select it from the *Edit* menu.
 
 # Files
 # Printing
