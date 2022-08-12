@@ -20,6 +20,10 @@ You can navigate around your document using <kbd>←</kbd>,<kbd>→</kbd>,<kbd>�
 
 Pressing <kbd>Home</kbd> following by any direction moves to the edge of the screen in that direction. Pressing <kbd>Home</kbd><kbd>Home</kbd> followed by any direction moves to the edge of the document in that direction.
 
+## Blocks
+
+You can select passages of text with blocks, then move, copy, format or erase them. To start a block, use <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F4</kbd>, or select it from the *Edit* menu.
+
 # Searching
 
 You can search your document with <kbd>F2</kbd>.
@@ -38,9 +42,6 @@ You can have multiple documents open simultaneously, switch between them with <k
 
 WordPerfect uses invisible codes to format your document, similar to HTML tags. You can use the reveal codes feature to browse and edit the codes, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F3</kbd>.
 
-## Blocks
-
-You can select passages of text with blocks, then move, copy, format or erase them. To start a block, use <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F4</kbd>, or select it from the *Edit* menu.
 
 # Files
 # Printing
