@@ -4,7 +4,7 @@ This page is a quick start guide for using WordPerfect for UNIX.
 
 The first thing you need to know is the menu is opened with <kbd>Esc</kbd>+<kbd>=</kbd>.
 
-This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the first letter of the menu you want.
+This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the highlighted letter of the menu you want.
 
 There are many standard shortcuts that work in most screens. In general, <kbd>F7</kbd> means *exit*, <kbd>F1</kbd> means *cancel*, and <kbd>F10</kbd> means *save*.
 
