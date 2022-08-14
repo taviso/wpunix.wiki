@@ -4,12 +4,11 @@ Lotus 1-2-3 is a powerful spreadsheet application for the UNIX terminal, with a 
 
 # Linking
 
-To create a link between a worksheet and a document, press <kbd>Ctrl</kbd>+<kbd>F5</kbd>, and select Spreadsheet.
+To create a link between a worksheet and a document, press <kbd>Ctrl</kbd>+<kbd>F5</kbd>, and select *Spreadsheet*.
 
-In the screenshots below, I am using [GNU screen](https://en.wikipedia.org/wiki/GNU_Screen) to have WordPerfect and Lotus 1-2-3 open simultaneously, allowing me to switch quickly between them.
+> Tip: In the screenshots below, I am using [GNU screen](https://en.wikipedia.org/wiki/GNU_Screen) to have WordPerfect and Lotus 1-2-3 open simultaneously, allowing me to switch quickly between them.
 
 ![image](https://user-images.githubusercontent.com/123814/184551458-9f4b7361-3fa5-43d2-ac6d-2621c97c684d.png)
-
 
 Use the *Create Link* screen, to choose the filename and the range you want to import.
 
