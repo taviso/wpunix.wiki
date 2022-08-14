@@ -70,7 +70,7 @@ If your search contains only lowercase letters, it will be case insensitive. If 
 
 You can have multiple documents open simultaneously, switch between them with <kbd>Shift</kbd>+<kbd>F3</kbd>.
 
-> Tip: If you have configured a color scheme, you might notice that your settings only applied to the first document. This is because you can have per-document settings, press <kbd>Shift</kbd>+<kbd>F3</kbd> in the Color setup to choose the second document colors!
+> Tip: You can have per-document color settings, press <kbd>Shift</kbd>+<kbd>F3</kbd> while in the `File > Setup > Display > Colors/Fonts/Attributes` screen to choose the second document colors!
 
 # Formatting
 
@@ -78,7 +78,9 @@ WordPerfect uses invisible codes to format your document, similar to HTML tags. 
 
 # Files
 
-Use `File > Retrieve` to load a document into Word Perfect. If you press <kbd>F5</kbd> at the prompt, you will see a directory browser that allows you to navigate, open and  search your documents.
+Use `File > Retrieve` to load a document into WordPerfect. You can press <kbd>F5</kbd> at the prompt to open a directory browser that allows you to navigate, open and  search your documents.
+
+> Tip: You can Retrieve data from [Lotus 1-2-3](https://github.com/taviso/123elf#lotus-1-2-3-for-linux) worksheets. This will link all your data together, giving you a complete terminal productivity suite!
 
 # Macros and Keyboard Bindings
 
