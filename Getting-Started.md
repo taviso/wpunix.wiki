@@ -2,17 +2,51 @@ This page is a quick start guide for using WordPerfect for UNIX on Linux.
 
 # Basics
 
-The first thing you need to know is the menu is opened with <kbd>Alt</kbd>+<kbd>=</kbd>.
+The first thing you need to know is the menu is opened with <kbd>Esc</kbd>+<kbd>=</kbd>.
 
-This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the first letter of the menu item you want.
+This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the first letter of the menu you want.
 
 There are many standard shortcuts in WordPerfect that work in most screens. In general, <kbd>F7</kbd> means *exit*, <kbd>F1</kbd> means *cancel*, and <kbd>F10</kbd> means *save*.
+
+![menu](https://user-images.githubusercontent.com/123814/184524062-9245f81e-9e3e-4b70-92b8-f18333d024be.png)
+
+> Tip: You can use <kbd>Alt</kbd>+<kbd>=</kbd> and <kbd>Esc</kbd>+<kbd>=</kbd> interchangeably.
 
 # Getting Help
 
 You can press the <kbd>F3</kbd> key at any time to open the online help. This works in most places, and will generally give you context relevant information.
 
 > Tip: Pressing <kbd>F3</kbd><kbd>F3</kbd><kbd>F3</kbd> will bring you to the about dialog!
+
+# Configuration
+
+The first thing you should do is configure where you would like WordPerfect to save your files.
+
+Press <kbd>Esc</kbd>+<kbd>=</kbd>, then navigate to `File > Setup > Location of Files`.
+
+Press <kbd>7</kbd>, and choose where you would like your Documents saved.
+
+A good choice might be your home directory, or your `Documents` directory.
+
+If you plan to create macros or rebind keys, you will also want to set your Keyboard/Macro Files to a directory you can write to.
+
+![setup](https://user-images.githubusercontent.com/123814/184523110-8b4854d2-d965-4c57-921e-336d98022303.png)
+
+## Printing
+
+The easiest way to print documents with WordPerfect is to use the included GhostScript driver.
+
+To enable this, press <kbd>Esc</kbd>+<kbd>=</kbd>, then navigate to `Print > Select Printer`.
+
+Press <kbd>2</kbd> to add a printer, and select `GhostScript` from the list.
+
+> Tip: Press <kbd>N</kbd> to search through long lists in WordPerfect!
+
+Select this driver, then configure a destination. A good choice might `~/printjob.ps`.
+
+You can now print your documents with <kbd>Shift</kbd>+<kbd>F7</kbd>.
+
+![printjob](https://user-images.githubusercontent.com/123814/184524039-60ca3020-1d1c-44ec-92a7-5a74a516a0ec.png)
 
 # Moving Around
 
@@ -30,7 +64,7 @@ You can search your document with <kbd>F2</kbd>.
 
 If your search contains only lowercase letters, it will be case insensitive. If you use any capitalization, it will be case sensitive.
 
-> Tip: You do not press <kbd>Enter</kbd> to search, that will search for a Hard Return code! You should press <kbd>F2</kbd> again.
+> Tip: Don't press <kbd>Enter</kbd> to search, that will search for a *hard return*! Press <kbd>F2</kbd> again to start the search.
 
 # Documents
 
@@ -42,9 +76,14 @@ You can have multiple documents open simultaneously, switch between them with <k
 
 WordPerfect uses invisible codes to format your document, similar to HTML tags. You can use the reveal codes feature to browse and edit the codes, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F3</kbd>.
 
-
 # Files
-# Printing
-# Configuration
-# Macros
+
+Use `File > Retrieve` to load a document into Word Perfect. If you press <kbd>F5</kbd> at the prompt, you will see a directory browser that allows you to navigate, open and  search your documents.
+
+# Macros and Keyboard Bindings
+
+You can customize how WordPerfect works by creating macros.
+
 # Further Reading
+
+The full manual is available online [here](https://lock.cmpxchg8b.com/files/wp8gui.pdf).
