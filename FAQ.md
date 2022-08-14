@@ -38,5 +38,5 @@ Try <kbd>Alt</kbd>+<kbd>Enter</kbd>, or if that keybinding is reserved on your s
 
 To move between columns press <kbd>Ctrl</kbd>+<kbd>Home</kbd>, followed by the direction of the column you want to move to.
 
-If that doesn't work, the column might not exist yet. Insert a hard page break in the first column to force the next column to be created, <kbd>Alt</kbd>+<kbd>Enter</kbd>.
+If that doesn't work, the column might not exist yet. Insert a hard page break in the first column to force the next column to be created, <kbd>Alt</kbd>+<kbd>Enter</kbd>. You can always remove the break later if necessary, using *Reveal Codes* if necessary.
 
