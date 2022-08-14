@@ -34,4 +34,9 @@ The main reason to use WordTsar is if you're already familiar with the WordStar 
 
 Try <kbd>Alt</kbd>+<kbd>Enter</kbd>, or if that keybinding is reserved on your system try <kbd>Esc</kbd>,<kbd>Enter</kbd>.
 
+#### Q. I have created two columns but cannot move between them?
+
+To move between columns press <kbd>Ctrl</kbd>+<kbd>Home</kbd>, followed by the direction of the column you want to move to.
+
+If that doesn't work, the column might not exist yet. Insert a hard page break in the first column to force the next column to be created, <kbd>Alt</kbd>+<kbd>Enter</kbd>.
 
