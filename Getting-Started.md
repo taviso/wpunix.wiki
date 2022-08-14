@@ -6,7 +6,7 @@ The first thing you need to know is the menu is opened with <kbd>Esc</kbd>+<kbd>
 
 This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the first letter of the menu you want.
 
-There are many standard shortcuts in WordPerfect that work in most screens. In general, <kbd>F7</kbd> means *exit*, <kbd>F1</kbd> means *cancel*, and <kbd>F10</kbd> means *save*.
+There are many standard shortcuts that work in most screens. In general, <kbd>F7</kbd> means *exit*, <kbd>F1</kbd> means *cancel*, and <kbd>F10</kbd> means *save*.
 
 ![menu](https://user-images.githubusercontent.com/123814/184524062-9245f81e-9e3e-4b70-92b8-f18333d024be.png)
 
@@ -16,7 +16,7 @@ There are many standard shortcuts in WordPerfect that work in most screens. In g
 
 You can press the <kbd>F3</kbd> key at any time to open the online help. This works in most places, and will generally give you context relevant information.
 
-> Tip: Pressing <kbd>F3</kbd><kbd>F3</kbd><kbd>F3</kbd> will bring you to the about dialog!
+> Tip: Pressing <kbd>F3</kbd><kbd>F3</kbd><kbd>F3</kbd> will bring you to the about screen!
 
 # Configuration
 
@@ -24,17 +24,17 @@ The first thing you should do is configure where you would like WordPerfect to s
 
 Press <kbd>Esc</kbd>+<kbd>=</kbd>, then navigate to `File > Setup > Location of Files`.
 
-Press <kbd>7</kbd>, and choose where you would like your Documents saved.
+Press <kbd>7</kbd>, and choose where you would like your documents saved.
 
 A good choice might be your home directory, or your `Documents` directory.
 
-If you plan to create macros or rebind keys, you will also want to set your Keyboard/Macro Files to a directory you can write to.
+If you plan to create macros or rebind keys, you will also want to set your macro directory.
 
 ![setup](https://user-images.githubusercontent.com/123814/184523110-8b4854d2-d965-4c57-921e-336d98022303.png)
 
 ## Printing
 
-The easiest way to print documents with WordPerfect is to use the included GhostScript driver.
+The easiest way to print documents is to use the included GhostScript driver.
 
 To enable this, press <kbd>Esc</kbd>+<kbd>=</kbd>, then navigate to `Print > Select Printer`.
 
@@ -42,7 +42,7 @@ Press <kbd>2</kbd> to add a printer, and select `GhostScript` from the list.
 
 > Tip: Press <kbd>N</kbd> to search through long lists in WordPerfect!
 
-Select this driver, then configure a destination. A good choice might `~/printjob.ps`.
+Select this driver, then configure a destination. A good choice might be `~/printjob.ps`.
 
 You can now print your documents with <kbd>Shift</kbd>+<kbd>F7</kbd>.
 
