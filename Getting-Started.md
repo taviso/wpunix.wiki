@@ -80,7 +80,7 @@ WordPerfect uses invisible codes to format your document, similar to HTML tags. 
 
 Use `File > Retrieve` to load a document into WordPerfect. You can press <kbd>F5</kbd> at the prompt to open a directory browser that allows you to navigate, open and  search your documents.
 
-> Tip: You can Retrieve data from [Lotus 1-2-3](https://github.com/taviso/123elf#lotus-1-2-3-for-linux) worksheets. This will link all your data together, giving you a complete terminal productivity suite!
+> Tip: You can Retrieve data from [Lotus 1-2-3](https://github.com/taviso/123elf#lotus-1-2-3-for-linux) worksheets. This will link your documents and data together, giving you a complete terminal productivity suite!
 
 # Macros and Keyboard Bindings
 
