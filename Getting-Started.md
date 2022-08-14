@@ -92,7 +92,7 @@ The full manual is available online [here](https://lock.cmpxchg8b.com/files/wp8g
 
 There are many excellent books on using WordPerfect, I recommend *Mastering WordPerfect 5.1 for DOS* by Alan Simpson, ISBN 0895886707. The content is almost entirely relevant to UNIX.
 
-There is a huge number of resources on [wpdos.org](http://www.columbia.edu/~em36/wpdos/).
+There is a huge number of resources on [wpdos.org](http://wpdos.org/), including many [UNIX specific hints and instructions](http://www.columbia.edu/~em36/wpdos/unix.html). In particular, there are additional guides and notes for WSL users.
 
 
 
