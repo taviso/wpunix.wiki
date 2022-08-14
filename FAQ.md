@@ -26,7 +26,7 @@ These are graphical Word Processors that cannot work in a terminal. WordPerfect 
 
 ##### WordTsar
 
-[WordTsar](http://wordtsar.ca/) is a clone of WordStar, a classic Word Processor. While WordStar was a terminal word processor, WordTsar is not.
+[WordTsar](http://wordtsar.ca/) is a clone of WordStar, a classic Word Processor and predecessor to WordPerfect. While WordStar was a terminal word processor, WordTsar is not.
 
 The main reason to use WordTsar is if you're already familiar with the WordStar bindings.
 
