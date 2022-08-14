@@ -46,7 +46,6 @@ You must be using a terminal that supports [Sixels](https://en.wikipedia.org/wik
 
 In display settings, enable the `vt340hi_sixel` graphics driver.
 
-The results can vary depending on your terminal settings, they generally look better with a black background.
-
+The results can vary depending on your terminal settings, they generally look better with a black or dark background.
 
 
