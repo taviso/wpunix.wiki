@@ -20,7 +20,7 @@ You can press the <kbd>F3</kbd> key at any time to open the online help. This wo
 
 # Configuration
 
-The first thing you will want to do is configure where WordPerfect will save your files.
+Before writing your first document, you should configure where WordPerfect will save your files.
 
 Press <kbd>Esc</kbd>+<kbd>=</kbd>, then navigate to `File > Setup > Location of Files`.
 
