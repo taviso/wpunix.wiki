@@ -89,3 +89,11 @@ You can customize how WordPerfect works by creating macros.
 # Further Reading
 
 The full manual is available online [here](https://lock.cmpxchg8b.com/files/wp8gui.pdf).
+
+There are many excellent books on using WordPerfect, I recommend *Mastering WordPerfect 5.1 for DOS* by Alan Simpson, ISBN 0895886707. The content is almost entirely relevant to UNIX.
+
+There is a huge number of resources on [wpdos.org](http://www.columbia.edu/~em36/wpdos/).
+
+
+
+
