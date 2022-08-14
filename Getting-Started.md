@@ -1,4 +1,4 @@
-This page is a quick start guide for using WordPerfect for UNIX on Linux.
+This page is a quick start guide for using WordPerfect for UNIX.
 
 # Basics
 
