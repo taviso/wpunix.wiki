@@ -42,7 +42,7 @@ If that doesn't work, the column might not exist yet. Insert a hard page break i
 
 #### Q. How do I enable graphical Print Previews, or the graphical Equation Editor?
 
-You must be using a terminal that supports [Sixels](https://en.wikipedia.org/wiki/Sixel). For example, XTerm.
+You must be using a terminal that supports [Sixels](https://en.wikipedia.org/wiki/Sixel). For example, XTerm, with [decTerminalID](https://invisible-island.net/xterm/manpage/xterm.html#VT100-Widget-Resources:decTerminalID) set to `vt340`.
 
 In display settings, enable the `vt340hi_sixel` graphics driver.
 
