@@ -40,3 +40,13 @@ To move between columns press <kbd>Ctrl</kbd>+<kbd>Home</kbd>, followed by the d
 
 If that doesn't work, the column might not exist yet. Insert a hard page break in the first column to force the next column to be created, <kbd>Alt</kbd>+<kbd>Enter</kbd>. You can always remove the break later if necessary, using *Reveal Codes* to find it.
 
+#### Q. How do I enable graphical Print Previews, or the graphical Equation Editor?
+
+You must be using a terminal that supports [Sixels](https://en.wikipedia.org/wiki/Sixel). For example, XTerm.
+
+In display settings, enable the `vt340hi_sixel` graphics driver.
+
+The results can vary depending on your terminal settings, they generally look better with a black background.
+
+
+
