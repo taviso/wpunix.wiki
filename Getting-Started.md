@@ -6,11 +6,11 @@ The first thing you need to know is the menu is opened with <kbd>Esc</kbd>+<kbd>
 
 This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the highlighted letter of the menu you want.
 
-There are many standard shortcuts that work in most screens. In general, <kbd>F7</kbd> means *exit*, <kbd>F1</kbd> means *cancel*, and <kbd>F10</kbd> means *save*.
-
-![menu](https://user-images.githubusercontent.com/123814/184524062-9245f81e-9e3e-4b70-92b8-f18333d024be.png)
+There are many standard shortcuts that work in almost any screen, the most important ones are *Exit* <kbd>F7</kbd> and *Cancel* <kbd>F1</kbd>. In general, *Exit* closes the screen and applies your changes, *Cancel* will abandon your changes.
 
 > Tip: You can use <kbd>Alt</kbd>+<kbd>=</kbd> and <kbd>Esc</kbd>+<kbd>=</kbd> interchangeably.
+
+![menu](https://user-images.githubusercontent.com/123814/184524062-9245f81e-9e3e-4b70-92b8-f18333d024be.png)
 
 # Getting Help
 
@@ -20,7 +20,7 @@ You can press the <kbd>F3</kbd> key at any time to open the online help. This wo
 
 # Configuration
 
-The first thing you should do is configure where you would like WordPerfect to save your files.
+The first thing you will want to do is configure where WordPerfect will save your files.
 
 Press <kbd>Esc</kbd>+<kbd>=</kbd>, then navigate to `File > Setup > Location of Files`.
 
@@ -70,7 +70,7 @@ If your search contains only lowercase letters, it will be case insensitive. If 
 
 You can have multiple documents open simultaneously, switch between them with <kbd>Shift</kbd>+<kbd>F3</kbd>.
 
-> Tip: You can have per-document color settings, press <kbd>Shift</kbd>+<kbd>F3</kbd> while in the `File > Setup > Display > Colors/Fonts/Attributes` screen to choose the second document colors!
+> Tip: You can have per-document display settings, press <kbd>Shift</kbd>+<kbd>F3</kbd> while in the `File > Setup > Display > Colors/Fonts/Attributes` screen to choose how the second document looks!
 
 # Formatting
 
