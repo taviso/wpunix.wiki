@@ -6,7 +6,9 @@ The first thing you need to know is the menu is opened with <kbd>Esc</kbd>+<kbd>
 
 This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the highlighted letter of the menu you want.
 
-There are many standard shortcuts that work in almost any screen. The most important ones are *Exit* <kbd>F7</kbd> and *Cancel* <kbd>F1</kbd>. In general, *Exit* closes the screen and saves your changes, *Cancel* will abandon your changes.
+There are many standard shortcuts that work in almost any screen. The most important ones are *<kbd>F7</kbd> Exit*  and *<kbd>F1</kbd> Cancel*.
+
+In general, Exit closes the screen and saves your changes, Cancel will abandon your changes.
 
 > Tip: You can use <kbd>Alt</kbd>+<kbd>=</kbd> and <kbd>Esc</kbd>+<kbd>=</kbd> interchangeably.
 
