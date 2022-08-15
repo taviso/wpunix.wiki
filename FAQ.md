@@ -64,7 +64,6 @@ Note that WordPerfect supports per-document colors. If you want the same colors 
 
 Enable Bullet numbering, `Tools > Define > Bullets`, then switch on Outline mode, `Tools > Outline > On`.
 
-You can make a macro to enable this quickly if you use it a lot.
 
 
 
