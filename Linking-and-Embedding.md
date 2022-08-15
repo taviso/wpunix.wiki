@@ -1,6 +1,6 @@
 You can use the *Link* feature in WordPerfect to import data from your [Lotus 1-2-3](https://github.com/taviso/123elf#lotus-1-2-3-for-linux) worksheets. For example, you might want to include a table of results in a research paper, or an itemized list of expenses in an invoice.
 
-Lotus 1-2-3 is a powerful spreadsheet application for the UNIX terminal, with a similar focus on efficiency and automation as WordPerfect. The two applications work together quite well.
+Lotus 1-2-3 is a powerful spreadsheet application for the UNIX terminal, with a similar focus on efficiency and automation as WordPerfect.
 
 # Linking
 
