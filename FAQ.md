@@ -34,7 +34,9 @@ The main reason to use WordTsar is if you're already familiar with the WordStar 
 
 Try <kbd>Alt</kbd>+<kbd>Enter</kbd>, or if that keybinding is reserved on your system try <kbd>Esc</kbd>+<kbd>Enter</kbd>.
 
-The WordPerfect documentation refers to <kbd>Ctrl</kbd>+<kbd>Enter</kbd>, but for historical reasons terminals do not always differentiate between <kbd>Enter</kbd> and <kbd>Ctrl</kbd>+<kbd>Enter</kbd>, so this can't always be used.
+The WordPerfect documentation refers to <kbd>Ctrl</kbd>+<kbd>Enter</kbd>, but for historical reasons many terminals do not differentiate between <kbd>Enter</kbd> and <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
+
+You can also select `Layout > Align > Hard Page` from the menu.
 
 #### Q. I have created two columns but cannot move between them?
 
