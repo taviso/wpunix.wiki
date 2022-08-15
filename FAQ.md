@@ -58,7 +58,11 @@ If you prefer the classic look, set the `BG` column to all `f` in `File > Setup 
 
 Note that WordPerfect supports per-document colors. If you want the same colors applied to all documents, press <kbd>Shift</kbd>+<kbd>F3</kbd> while on the Color screen.
 
+##### Q. How do I use bullet points?
 
+Enable Bullet numbering, `Tools > Define > Bullets`, then switch on Outline mode, `Tools > Outline > On`.
+
+You can make a macro to enable this quickly if you use it a lot.
 
 
 
