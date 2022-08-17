@@ -52,7 +52,11 @@ You can now print your documents with <kbd>Shift</kbd>+<kbd>F7</kbd>.
 
 ### Cups
 
-If you would prefer to use your printer directly, remember to install the `cups-bsd` package to get `lpr`. If you don't do this, WordPerfect will not be able to submit print jobs.
+If you would prefer to use your printer directly, remember to install the `cups-bsd` package to get `lpr`.
+
+WordPerfect also requires the `/etc/printcap` file, which may not be populated automatically on modern Linux distributions.
+
+There are instructions for resolving this in the [Administrators Handbook](https://debian-handbook.info/browse/squeeze/sect.config-printing.html).
 
 # Moving Around
 
