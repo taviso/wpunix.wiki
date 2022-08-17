@@ -20,7 +20,7 @@ If you *are* concerned about the appearance and layout of the physical page, the
 
 Many professional writers report that they find themselves unable to resist tinkering with styles and fonts rather than getting words on the page. If that sounds like you, then WordGrinder might be what you're looking for.
 
-##### LibreOffice Writer / Google Docs
+##### LibreOffice Writer / Google Docs / LyX
 
 These are graphical Word Processors that cannot work in a terminal. WordPerfect for UNIX is a terminal application that focuses on efficiency and automation, without sacrificing powerful editing features.
 
