@@ -6,7 +6,7 @@ The number one question anyone ever asks 😃
 
 Vim and Emacs are powerful *Text Editors*, WordPerfect is a *Word Processor*. The fundamental difference between these two applications is that a Word Processor understands the physical page dimensions and proportional font geometry. If you're concerned with the layout and appearance of the printed page, then a text editor is simply not the right tool for the job.
 
-##### LaTeX
+##### LaTeX / LyX
 
 LaTeX is a *Typesetting System*, not a *Word Processor*. [Quoting](https://www.latex-project.org/about/) the LaTeX authors:
 
@@ -20,7 +20,7 @@ If you *are* concerned about the appearance and layout of the physical page, the
 
 Many professional writers report that they find themselves unable to resist tinkering with styles and fonts rather than getting words on the page. If that sounds like you, then WordGrinder might be what you're looking for.
 
-##### LibreOffice Writer / Google Docs / LyX
+##### LibreOffice Writer / Google Docs
 
 These are graphical Word Processors that cannot work in a terminal. WordPerfect for UNIX is a terminal application that focuses on efficiency and automation, without sacrificing powerful editing features.
 
