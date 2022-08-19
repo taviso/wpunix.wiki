@@ -64,6 +64,8 @@ Note that WordPerfect supports per-document colors. If you want the same colors 
 
 Enable Bullet numbering, `Tools > Define > Bullets`, then switch on Outline mode, `Tools > Outline > On`.
 
+#### Q. I get an error like `File not found -- altx.wpm`, is this a bug?
 
+No, the <kbd>Alt</kbd>- keys are reserved for "Quick Macros", but you haven't defined one.
 
-
+You can bind them to any function or macro you like.
