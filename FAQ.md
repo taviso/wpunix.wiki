@@ -68,4 +68,16 @@ Enable Bullet numbering, `Tools > Define > Bullets`, then switch on Outline mode
 
 No, the <kbd>Alt</kbd>- keys are reserved for "Quick Macros", but you haven't defined one.
 
-You can bind them to any function or macro you like.
+You can bind them to any function or macro you like. For example, if there is a function you use regularly but it's inconveniently deep in a menu.
+
+Perhaps you like to use bullet points, you bind them to <kbd>Alt</kbd>-<kbd>B</kbd> like this:
+
+1. `Tools > Macro > Define`
+2. Name it `altb`, and enter `Enable Bullets` as the description.
+3. You should see `Macro Def` blinking, enter <kbd>Esc</kbd><kbd>=</kbd><kbd>t</kbd><kbd>d</kbd><kbd>b</kbd><kbd>Enter</kbd><kbd>o</kbd><kbd>o</kbd><kbd>Enter</kbd>.
+4. Press <kbd>Ctrl</kbd>-<kbd>F10</kbd> to end the macro.
+
+You can now turn on bullets by pressing <kbd>Alt</kbd>-<kbd>B</kbd>.
+
+
+
