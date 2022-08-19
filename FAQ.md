@@ -70,7 +70,7 @@ No, the <kbd>Alt</kbd>- keys are reserved for "Quick Macros", but you haven't de
 
 You can bind them to any function or macro you like. For example, if there is a function you use regularly but it's inconveniently deep in a menu.
 
-Perhaps you like to use bullet points, you bind them to <kbd>Alt</kbd>-<kbd>B</kbd> like this:
+Perhaps you like to use bullet points, you could bind them to <kbd>Alt</kbd>-<kbd>B</kbd> like this:
 
 1. `Tools > Macro > Define`
 2. Name it `altb`, and enter `Enable Bullets` as the description.
