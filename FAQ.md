@@ -24,12 +24,6 @@ Many professional writers report that they find themselves unable to resist tink
 
 These are graphical Word Processors that cannot work in a terminal. WordPerfect for UNIX is a terminal application that focuses on efficiency and automation, without sacrificing powerful editing features.
 
-##### WordTsar
-
-[WordTsar](http://wordtsar.ca/) is a clone of WordStar, a classic Word Processor and predecessor to WordPerfect. While WordStar was a terminal word processor, WordTsar is not.
-
-The main reason to use WordTsar is if you're already familiar with the WordStar bindings.
-
 #### Q. How do I insert a hard page break?
 
 Try <kbd>Alt</kbd>+<kbd>Enter</kbd>, or if that keybinding is reserved on your system try <kbd>Esc</kbd>+<kbd>Enter</kbd>.
@@ -72,7 +66,7 @@ You can bind them to any function or macro you like. For example, if there is a 
 
 Perhaps you like to use bullet points, you could bind them to <kbd>Alt</kbd>+<kbd>B</kbd> like this:
 
-1. `Tools > Macro > Define`
+1. Select `Tools > Macro > Define`.
 2. Name it `altb`, and enter `Enable Bullets` as the description.
 3. You should see `Macro Def` blinking. Enter <kbd>Esc</kbd><kbd>=</kbd><kbd>t</kbd><kbd>d</kbd><kbd>b</kbd><kbd>Enter</kbd><kbd>o</kbd><kbd>o</kbd><kbd>Enter</kbd>.
 4. Press <kbd>Ctrl</kbd>+<kbd>F10</kbd> to end the macro.
