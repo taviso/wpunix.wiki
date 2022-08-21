@@ -6,7 +6,7 @@ The first thing you need to know is the menu is opened with <kbd>Esc</kbd>+<kbd>
 
 This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the highlighted letter of the menu you want.
 
-There are many standard shortcuts that work in almost any screen. The most important ones are *<kbd>F7</kbd> Exit*  and *<kbd>F1</kbd> Cancel*.
+There are many [standard shortcuts](https://github.com/taviso/wpunix/wiki/Keybindings) that work in almost any screen. The most important ones to know right now are *<kbd>F7</kbd> Exit* and *<kbd>F1</kbd> Cancel*.
 
 In general, Exit closes the screen and saves your changes, Cancel will abandon your changes.
 
