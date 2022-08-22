@@ -6,7 +6,7 @@ The first thing you need to know is the menu is opened with <kbd>Esc</kbd>+<kbd>
 
 This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the highlighted letter of the menu you want.
 
-The function keys always have the same meaning throughout WordPerfect, the most important ones to know right now are *<kbd>F7</kbd> Exit* and *<kbd>F1</kbd> Cancel*. Exit will close the screen and save your changes, Cancel will abandon your changes.
+The function keys always have the same meaning throughout WordPerfect. The most important ones are *<kbd>F7</kbd> Exit* and *<kbd>F1</kbd> Cancel*. Exit will close the screen and save your changes, Cancel will abandon your changes.
 
 There is a full list of function keys [here](https://github.com/taviso/wpunix/wiki/Keybindings), but you don't have to learn them all now!
 
