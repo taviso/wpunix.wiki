@@ -68,13 +68,19 @@ Pressing <kbd>Home</kbd> following by any direction moves to the edge of the scr
 
 ## Searching
 
-You can search your document with <kbd>F2</kbd>.
-
-If your search contains only lowercase letters, it will be case insensitive. If you use any capitalization, it will be case sensitive.
+You can search your document with <kbd>F2</kbd>, you will be prompted to enter a string so search for.
 
 > Tip: Don't press <kbd>Enter</kbd> to search, that will search for a *hard return*! Press <kbd>F2</kbd> again to start the search.
 
-To search backwards from the cursor, use <kbd>Shift</kbd>+<kbd>F2</kbd>, and to *Search and Replace*, use <kbd>Alt</kbd>+<kbd>F2</kbd>.
+To search backwards from the cursor, use <kbd>Shift</kbd>+<kbd>F2</kbd>, and to use *Search and Replace*, use <kbd>Alt</kbd>+<kbd>F2</kbd>.
+
+### Search Tips
+
+- If your search contains only lowercase letters, it will be case insensitive. If you use any capitalization, it will be case sensitive.
+- You can use wildcards wild search, press <kbd>Ctrl</kbd>+<kbd>V</kbd>,<kbd>Ctrl</kbd>+<kbd>X</kbd> and a `^X` character will be entered.
+  The `^X` can represent any single character. For example, *d^Xsh* will match *dish* and *dash*, but not *demolish*.
+- Just press <kbd>F2</kbd><kbd>F2</kbd> to repeat the last search.
+- You can search for WordPerfect codes, just enter them as you would normally. For example, you could search for bold text by pressing <kbd>F6</kbd>.
 
 ## Blocks
 
