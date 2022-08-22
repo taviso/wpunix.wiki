@@ -50,6 +50,8 @@ You can now print your documents with <kbd>Shift</kbd>+<kbd>F7</kbd>.
 
 ![printjob](https://user-images.githubusercontent.com/123814/184524039-60ca3020-1d1c-44ec-92a7-5a74a516a0ec.png)
 
+> Tip: There is a useful `ps2pdf` utility included with GhostScript.
+
 ### Cups
 
 If you would prefer to use your printer directly, remember to install the `cups-bsd` package to get `lpr`.
