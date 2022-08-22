@@ -66,17 +66,19 @@ You can navigate around your document using <kbd>←</kbd>,<kbd>→</kbd>,<kbd>�
 
 Pressing <kbd>Home</kbd> following by any direction moves to the edge of the screen in that direction. Pressing <kbd>Home</kbd><kbd>Home</kbd> followed by any direction moves to the edge of the document in that direction.
 
-## Blocks
-
-You can select passages of text with blocks, then move, copy, format or erase them. To start a block, use <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F4</kbd>, or select it from the *Edit* menu.
-
-# Searching
+## Searching
 
 You can search your document with <kbd>F2</kbd>.
 
 If your search contains only lowercase letters, it will be case insensitive. If you use any capitalization, it will be case sensitive.
 
 > Tip: Don't press <kbd>Enter</kbd> to search, that will search for a *hard return*! Press <kbd>F2</kbd> again to start the search.
+
+To search backwards from the cursor, use <kbd>Shift</kbd>+<kbd>F2</kbd>, and to *Search and Replace*, use <kbd>Alt</kbd>+<kbd>F2</kbd>.
+
+## Blocks
+
+You can select passages of text with blocks, then move, copy, format or erase them. To start a block, use <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F4</kbd>, or select it from the *Edit* menu.
 
 # Documents
 
@@ -97,6 +99,32 @@ Use `File > Retrieve` to load a document into WordPerfect. You can press <kbd>F5
 # Macros and Keyboard Bindings
 
 You can customize how WordPerfect works by creating macros.
+
+## Recording a Macro
+
+`FIXME`
+
+## Editing a Macro
+
+You might only ever use simple keystroke macros, but WordPerfect macros can be extended with logic, flow control, variables and more.
+
+This is beyond the scope of this introduction, but see the Further Reading section for links to more information.
+
+## Quick Macros
+
+You can bind macros to the keys <kbd>Alt</kbd>-<kbd>A</kbd> to <kbd>Alt</kbd>-<kbd>Z</kbd>. These are called the *Quick Macros*, they're for quick access to your most commonly used functions.
+
+In order to make a macro a Quick Macro, when prompted for a name simply call it `alta`, `altb`, `altc` and so on. 
+
+## Rebinding Keys
+
+You can rebind keys to different functions, or even assign macros to any key by editing your *Keyboard Layout*.
+
+To do this, select `Setup > Keyboard Layout` and then choose Create, Copy or Edit a layout.
+
+This menu allows you to assign macros or functions to any key.
+
+> Tip: Be Careful! You could accidentally assign a macro to an important key like <kbd>A</kbd> and have trouble fixing it! Always backup your keyboard file before editing it, it's stored in your Macro directory.
 
 # Further Reading
 
