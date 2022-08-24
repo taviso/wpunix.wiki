@@ -73,5 +73,44 @@ Perhaps you like to use bullet points, you could bind them to <kbd>Alt</kbd>+<kb
 
 You can now turn on bullets by pressing <kbd>Alt</kbd>+<kbd>B</kbd>.
 
+#### Q. I do not like the mouse, how do I disable it?
+
+Mouse support changes how the *PRIMARY* selection buffer works in terminals.
+
+This is required so that the terminal can differentiate between a *click* operation and a clipboard operation. In most terminals, you hold <kbd>Shift</kbd> to indicate you are trying to select or paste text.
+
+If you find this an annoyance, there are two options.
+
+1. In XTerm you can toggle mouse support on and off at runtime.
+
+Hold <kbd>Ctrl</kbd> and click the right mouse button, then select `Allow Mouse Ops` from the menu.
+
+To disable mouse support by default, add `XTerm*allowMouseOps: false` to your `.Xresources`.
+
+2. Alternatively, add `export WPTERM=xterm-nomouse` to your `.bashrc`.
+
+#### Q. I need typographic quotes, how do I enable them?
+
+Three macros are included to achieve this.
+
+Navigate to `File > Setup > Keyboard Layout`, and select `Edit` on your layout.
+
+1. Select `Retrieve`, press <kbd>"</kbd> and enter `/opt/wp80/wpmacros/tdquotes.wpm`.
+2. Select `Retrieve`, press <kbd>'</kbd> and enter `/opt/wp80/wpmacros/tsquotes.wpm`.
+3. Select `Retrieve`, press <kbd>-</kbd> and enter `/opt/wp80/wpmacros/emdash.wpm`.
+
+You should now get typographic quotes.
+
+#### Q. I am using Windows Terminal and inserting text appears to corrupt lines?
+
+This is because Windows Terminal does not correctly emulate hardware IRM (Insert Replace Mode).
+
+As of this writing, this is fixed in **Windows Terminal Preview** (available in the Windows Store), but not the stable release.
+
+You can track progress on this bug [here](https://github.com/microsoft/terminal/issues/1947).
+
+#### Q. Can I edit my macro in a normal editor?
+
+Yes, use [mactool](https://github.com/taviso/wpunix/tree/main/macro#mactool).
 
 
