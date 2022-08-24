@@ -83,7 +83,7 @@ If you find this an annoyance, there are two options.
 
 1. In XTerm you can toggle mouse support on and off at runtime.
 
-Hold <kbd>Ctrl</kbd> and click the right mouse button, then select `Allow Mouse Ops` from the menu.
+Hold <kbd>Ctrl</kbd>, **click and hold** the right mouse button, then select `Allow Mouse Ops` from the menu.
 
 To disable mouse support by default, add `XTerm*allowMouseOps: false` to your `.Xresources`.
 
