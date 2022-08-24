@@ -49,6 +49,7 @@ for (i, 1, 100, 1)
 endfor
 ```
 
+There are more examples available in the [macrotool](https://github.com/taviso/wpunix/tree/main/macro) directory.
 
 ## Quoting Rules
 
@@ -91,4 +92,3 @@ You can set the macro title with `#pragma title Macro Title`.
 If you want to use the modern syntax, you must `#include "macro.h"`.
 
 There are headers defining various constants and helper functions, such as `system.h` for working with `{SYSTEM}`, and `keycodes.h` for working with `{KTON}`.
-
