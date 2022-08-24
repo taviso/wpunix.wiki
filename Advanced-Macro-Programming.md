@@ -4,7 +4,7 @@ The traditional WordPerfect macro language works really well for keystroke macro
 
 For advanced macro programs, it can be hard to read and error prone.
 
-The `wpmactool` utility introduces an optional new macro syntax that attempts to solve some of these problems. It provides convenience functions that workaround known problems, and a more familiar syntax.
+The `mactool` utility introduces an optional new macro syntax that attempts to solve some of these problems. It provides convenience functions that workaround known problems, and a more familiar syntax.
 
 It also allows you to use a regular text editor, rather than using the limited built-in editor.
 
