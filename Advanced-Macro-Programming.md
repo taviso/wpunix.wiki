@@ -1,6 +1,6 @@
 # Modern Syntax
 
-The traditional WordPerfect macro language works well for keystroke macros. For advanced macro programs, it is frankly quite difficult to love. It's hard to read, error prone to write, and the commands are quirky and inconsistent.
+The traditional WordPerfect macro language works well for keystroke macros. For advanced macro programs, it is frankly quite difficult to love. It's hard to read, error prone, and the commands are quirky and inconsistent.
 
 The `wpmactool` utility introduces an optional new macro syntax that attempts to solve some of these problems. It provides convenience functions that workaround known problems, and a more familiar syntax.
 
