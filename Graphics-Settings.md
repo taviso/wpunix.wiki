@@ -63,12 +63,17 @@ xwininfo: Window id: 0x1a0000c "xterm"
 
 The `resize increment` figures are necessary to figure out how many pixels in a character cell, in this case you can see it's 6x13.
 
-Now enter this command: `printf "%ux%u\n" $((COLUMNS * 6)) $((LINES * 13))`
+Now enter this command:
+
+```
+$ printf "%ux%u\n" $((COLUMNS * 6)) $((LINES * 13))
+480x312
+```
 
 Replace the `6` with your `x resize increment` and the 13 with your `y resize increment`, then use this setting for your `maxGraphicSize` in `~/.Xresources`
 
 ```
-XTerm*maxGraphicSize:           1300x780
+XTerm*maxGraphicSize:           480x312
 ```
 
 > FIXME: add instructions for scaling WordPerfect.
