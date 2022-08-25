@@ -82,8 +82,8 @@ If your search contains only lowercase letters, it will be case insensitive. If 
 
 ### Search Tips
 
-- There is a wildcard operator, press <kbd>Ctrl</kbd>+<kbd>V</kbd>,<kbd>Ctrl</kbd>+<kbd>X</kbd> and a `^X` character will be entered.
-  The `^X` can represent any single character. For example, *d^Xsh* will match *dish* and *dash*, but not *demolish*.
+- There is a wildcard operator, press <kbd>Ctrl</kbd>+<kbd>V</kbd>,<kbd>Ctrl</kbd>+<kbd>X</kbd> and a **^X** character will be entered.
+  The **^X** can represent any single character. For example, *d*^X*sh* will match *dish* and *dash*, but not *demolish*.
 - Just press <kbd>F2</kbd><kbd>F2</kbd> to repeat the last search.
 - You can search for WordPerfect codes, just enter them as you would normally. For example, you could search for bold text by pressing <kbd>F6</kbd>.
 
