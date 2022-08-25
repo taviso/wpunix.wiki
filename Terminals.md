@@ -1,6 +1,6 @@
 It can be tricky to get some terminals working perfectly with WordPerfect, this page contains configuration tips and troubleshooting steps.
 
-# Terminals
+# Features Supported
 
 | Terminal                   |[🖥️](# "Basic text display functional.")|[🖨️](# "Major attributes displayed.")|[🖼️](# "Graphics features supported.")|[🖱️](# "Mouse input supported.")|[⌨️](# "Important key bindings functional.")|[🌎](# "i18n input/display working.")
 |----------------------------|----|-----|----|-----|----|---
@@ -10,6 +10,8 @@ It can be tricky to get some terminals working perfectly with WordPerfect, this 
 | Gnome Terminal             | ✅ | ✅ | ❌ | ✅ | ✅ | ✅
 | Windows Terminal           | [⚠️](# "Only working in Beta/Preview") | ✅ | ❌ | [👷](# "Could be made to work") | ✅ | ✅
 | GNU Screen                 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅
+
+# Configuration
 
 ## XTerm
 
