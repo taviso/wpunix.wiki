@@ -1,6 +1,6 @@
 It can be tricky to get terminal graphics working perfectly, this page contains configuration tips and troubleshooting steps.
 
-There are only two features that can use graphics, *View Document* <kbd>Shift</kbd>+<kbd>F7</kbd>,<kbd>6</kbd> and the *Equation Editor*, <kbd>Alt</kbd>+<kbd>F9</kbd>,<kbd>6</kbd>,<kbd>1</kbd>,<kbd>9</kbd>. In both cases, if graphics are not available they support a text fallback mode that uses ASCII art and line drawing.
+There are only two features that can use graphics, *View Document* <kbd>Shift</kbd>+<kbd>F7</kbd>,<kbd>6</kbd> and the *Equation Editor*, <kbd>Alt</kbd>+<kbd>F9</kbd>,<kbd>6</kbd>,<kbd>1</kbd>,<kbd>9</kbd>. In both cases, if graphics are not available they support a basic text fallback mode that uses ASCII art and line drawing.
 
 # Supported Terminals
 
