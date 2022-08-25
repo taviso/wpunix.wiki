@@ -122,6 +122,7 @@ Here are a few things to test, some users have reported that one of these have r
 1. If you're using XTerm, try setting [privateColorRegisters](https://invisible-island.net/xterm/manpage/xterm.html#VT100-Widget-Resources:privateColorRegisters) to false.
 2. Try using a black background, the equation editor in particular works better with a dark background.
 3. In `File > Setup > Display > Colors` try using default colors (`a`) for all attributes.
+4. While in the View Document screen, press <kbd>Shift</kbd>+<kbd>F3</kbd> twice.
 
 #### Q. When using GNU screen, the background is sometimes not colored correctly.
 
