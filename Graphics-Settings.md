@@ -80,3 +80,11 @@ These settings have been found to improve results for some users:
 ```
 XTerm*privateColorRegisters:    false
 ```
+
+# Enabling Graphics
+
+In WordPerfect, navigate to `File > Setup > Display` and select `Graphics Screen Type`.
+
+From the list, choose `vt340hi_sixel`
+
+> FIXME: Add gif of enabling this.
