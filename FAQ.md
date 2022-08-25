@@ -46,11 +46,11 @@ In display settings, enable the `vt340hi_sixel` graphics driver.
 
 The results can vary depending on your terminal settings, they generally look better with a black or dark background.
 
-#### Q. Why is WordPerfect not as blue as I remember?
+#### Q. I've used WordPerfect in the past, why is it not as blue as I remember?
 
 The DOS versions of WordPerfect used a white-on-blue color scheme by default, whereas the UNIX version uses [default](https://invisible-island.net/ncurses/man/default_colors.3x.html) colors.
 
-If you prefer the classic look, set the `BG` column to all `f` in `File > Setup > Display > Colors`.
+If you prefer the DOS look, set the `BG` column to all `f` in `File > Setup > Display > Colors`.
 
 Note that WordPerfect supports per-document colors. If you want the same colors applied to all documents, press <kbd>Shift</kbd>+<kbd>F3</kbd> while on the Color screen.
 
