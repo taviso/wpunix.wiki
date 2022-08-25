@@ -1,6 +1,6 @@
 It can be tricky to get some terminals working perfectly with WordPerfect, this page contains configuration tips and troubleshooting steps.
 
-# Features Supported
+# Features
 
 | Terminal                   |[🖥️](# "Basic text display functional.")|[🖨️](# "Major attributes displayed.")|[🖼️](# "Graphics features supported.")|[🖱️](# "Mouse input supported.")|[⌨️](# "Important key bindings functional.")|[🌎](# "i18n input/display working.")
 |----------------------------|----|-----|----|-----|----|---
