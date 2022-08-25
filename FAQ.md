@@ -91,15 +91,19 @@ To disable mouse support by default, add `XTerm*allowMouseOps: false` to your `.
 
 #### Q. I need typographic, or "smart" quotes, how do I enable them?
 
-There are some macros included to achieve this.
+There is a macro included in the distribution to achieve this.
 
-Navigate to `File > Setup > Keyboard Layout`, and select `Edit` on your layout.
+Navigate to `File > Setup > Keyboard Layout`, and select `Edit` on your layout. If you don't have a layout already, you may need to create one.
 
-1. Select `Retrieve`, press <kbd>"</kbd> and enter `/opt/wp80/wpmacros/tdquotes.wpm`.
-2. Select `Retrieve`, press <kbd>'</kbd> and enter `/opt/wp80/wpmacros/tsquotes.wpm`.
-3. Select `Retrieve`, press <kbd>-</kbd> and enter `/opt/wp80/wpmacros/emdash.wpm`.
+Select `Retrieve`, press <kbd>"</kbd> and enter `/opt/wp80/wpmacros/tdquotes.wpm`.
 
-You should now get typographic quotes.
+You should now get typographic quotes, <kbd>"</kbd> → <kbd>“</kbd><kbd>”</kbd>.
+
+You can optionally repeat the process with these similar macros:
+
+- For typographic single quotes <kbd>'</kbd> → <kbd>‛</kbd><kbd>’</kbd>, select `Retrieve`, press <kbd>'</kbd> and enter `/opt/wp80/wpmacros/tsquotes.wpm`.
+- For typographic emdash <kbd>-</kbd><kbd>-</kbd> → <kbd>—</kbd>, select `Retrieve`, press <kbd>-</kbd> and enter `/opt/wp80/wpmacros/emdash.wpm`.
+- For typographic ellipsis <kbd>.</kbd><kbd>.</kbd><kbd>.</kbd> → <kbd>…</kbd>, select `Retrieve`, press <kbd>.</kbd> and enter `/opt/wp80/wpmacros/ellipsis.wpm`.
 
 #### Q. I am using Windows Terminal and inserting text appears to corrupt lines?
 
