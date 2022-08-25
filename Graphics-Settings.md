@@ -6,9 +6,11 @@ There are only two features that can use graphics, *View Document* <kbd>Shift</k
 
 Not all terminals support graphics, and even those that do might not understand any of the graphics formats supported by WordPerfect.
 
+The recommended graphics format is [sixels](https://en.wikipedia.org/wiki/Sixel) -- some terminals call this VT340 emulation.
+
 ## Testing Sixels
 
-Here is how to check if [sixels](https://en.wikipedia.org/wiki/Sixel) are enabled in your terminal. First, install [ImageMagick](https://imagemagick.org/index.php).
+Here is how to check if sixels are enabled in your terminal. First, install [ImageMagick](https://imagemagick.org/index.php).
 
 | Distribution     | Command
 |------------------|-----------------------------
