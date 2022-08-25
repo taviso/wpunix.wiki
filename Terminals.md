@@ -1,4 +1,37 @@
-It can be tricky to get terminals working perfectly, this page contains configuration tips and troubleshooting steps.
+It can be tricky to get some terminals working perfectly with WordPerfect, this page contains configuration tips and troubleshooting steps.
+
+# Terminals
+
+| Terminal                   |[🖥️](# "Basic text display functional.")|[🖨️](# "Major attributes displayed.")|[🖼️](# "Graphics features supported.")|[🖱️](# "Mouse input supported.")|[⌨️](# "Important key bindings functional.")|[🌎](# "i18n input/display working.")
+|----------------------------|----|-----|----|-----|----|---
+| XTerm                      | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 
+| Konsole                    | ✅ | ✅ | ✅ | [👷](# "Could be made to work") | ✅ | ✅
+| Urxvt                      | ✅ | ✅ | ❌ | ✅ | ✅ | ✅
+| Gnome Terminal             | ✅ | ✅ | ❌ | ✅ | ✅ | ✅
+| Windows Terminal           | [⚠️](# "Only working in Beta/Preview") | ✅ | ❌ | [👷](# "Could be made to work") | ✅ | ✅
+| GNU Screen                 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅
+
+## XTerm
+
+XTerm is the gold standard and recommended terminal for use with WordPerfect. It's highly compatible, configurable and feature rich.
+
+## GNU screen
+
+GNU screen works well, but requires `Background Color Erase`, which is not enabled by default.
+
+## Gnome Terminal
+
+Gnome Terminal works perfectly, but does not support sixels.
+
+## Windows Terminal
+
+The stable version of Windows Terminal does not work reliably, because of missing IRM emulation (Insert Replace Mode).
+
+Windows Terminal Preview, available from the Windows Store, does appear to be functional.
+
+## Urxvt
+
+Urxvt works perfectly, but does not support sixels.
 
 # Graphics
 
