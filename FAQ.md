@@ -89,9 +89,9 @@ To disable mouse support by default, add `XTerm*allowMouseOps: false` to your `.
 
 2. Alternatively, add `export WPTERM=xterm-nomouse` to your `.bashrc`.
 
-#### Q. I need typographic quotes, how do I enable them?
+#### Q. I need typographic, or "smart" quotes, how do I enable them?
 
-Three macros are included to achieve this.
+There are some macros included to achieve this.
 
 Navigate to `File > Setup > Keyboard Layout`, and select `Edit` on your layout.
 
@@ -111,18 +111,18 @@ You can track progress on this bug [here](https://github.com/microsoft/terminal/
 
 #### Q. Can I edit my macro in a normal editor?
 
-Yes, use [mactool](https://github.com/taviso/wpunix/tree/main/macro#mactool).
+Yes! You can use [mactool](https://github.com/taviso/wpunix/tree/main/macro#mactool), then use any editor you like (vim, emacs, etc).
 
 #### Q. Why do I see small visual glitches when using the sixel driver?
 
 I've received a few reports of this, the cause is unclear.
 
-Here are a few things to test, some users have reported that one of these have resolved it.
+Here are a few things to test, multiple users have reported that one of these have resolved the issue.
 
 1. If you're using XTerm, try setting [privateColorRegisters](https://invisible-island.net/xterm/manpage/xterm.html#VT100-Widget-Resources:privateColorRegisters) to false.
-2. Try using a black background, the equation editor in particular works better with a dark background.
-3. In `File > Setup > Display > Colors` try using default colors (`a`) for all attributes.
-4. While in the View Document screen, press <kbd>Shift</kbd>+<kbd>F3</kbd> twice.
+2. While in the View Document screen, press <kbd>Shift</kbd>+<kbd>F3</kbd> twice.
+3. Try using a black background, the equation editor in particular works better with a dark background.
+4. In `File > Setup > Display > Colors` try using default colors (`a`) for all attributes.
 
 #### Q. When using GNU screen, the background is sometimes not colored correctly.
 
