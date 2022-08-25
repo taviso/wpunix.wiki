@@ -64,7 +64,11 @@ There are instructions for resolving this in the [Administrators Handbook](https
 
 You can navigate around your document using <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd>.
 
-Pressing <kbd>Home</kbd> following by any direction moves to the edge of the screen in that direction. Pressing <kbd>Home</kbd><kbd>Home</kbd> followed by any direction moves to the edge of the document in that direction.
+Pressing <kbd>Home</kbd> followed by any direction moves to the edge of the screen in that direction. Pressing <kbd>Home</kbd><kbd>Home</kbd> followed by any direction moves to the edge of the document in that direction.
+
+You can jump to any page by pressing <kbd>Ctrl</kbd>+<kbd>Home</kbd> and entering a page number. If you enter a *letter* or punctuation, you will jump ahead to the next occurrence. For example, <kbd>Ctrl</kbd>+<kbd>Home</kbd><kbd>.</kbd> will jump to the end of the sentence.
+
+> Tip: You can undo your last `GoTo` operation, just press <kbd>Ctrl</kbd>+<kbd>Home</kbd><kbd>Ctrl</kbd>+<kbd>Home</kbd>.
 
 ## Searching
 
