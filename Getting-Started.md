@@ -8,7 +8,7 @@ This highlights the menu bar, and you can select the option you want with <kbd>â
 
 The function keys always have the same meaning throughout WordPerfect. The most important ones are *<kbd>F7</kbd> Exit* and *<kbd>F1</kbd> Cancel*. Exit will close the screen and save your changes, Cancel will abandon your changes.
 
-There is a full list of function keys [here](https://github.com/taviso/wpunix/wiki/Keybindings), but you don't have to learn them all now!
+There is a full list of [[Keybindings]], but you don't have to learn them all now!
 
 > Tip: You can use <kbd>Alt</kbd>+<kbd>=</kbd> and <kbd>Esc</kbd>+<kbd>=</kbd> interchangeably.
 
@@ -105,7 +105,7 @@ WordPerfect uses invisible codes to format your document, similar to HTML tags. 
 
 Use `File > Retrieve` to load a document into WordPerfect. You can press <kbd>F5</kbd> at the prompt to open a directory browser that allows you to navigate, open and  search your documents.
 
-> Tip: You can include data from [Lotus 1-2-3](https://github.com/taviso/123elf#lotus-1-2-3-for-linux) worksheets in your documents. See [Linking and Embedding](https://github.com/taviso/wpunix/wiki/Linking-and-Embedding) for more information!
+> Tip: You can include data from [Lotus 1-2-3](https://github.com/taviso/123elf#lotus-1-2-3-for-linux) worksheets in your documents. See [[Linking and Embedding]] for more information!
 
 # Macros and Keyboard Bindings
 
