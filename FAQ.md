@@ -42,9 +42,7 @@ If that doesn't work, the column might not exist yet. Insert a hard page break i
 
 You must be using a terminal that supports [Sixels](https://en.wikipedia.org/wiki/Sixel). For example, XTerm, with [decTerminalID](https://invisible-island.net/xterm/manpage/xterm.html#VT100-Widget-Resources:decTerminalID) set to `vt340`.
 
-In display settings, enable the `vt340hi_sixel` graphics driver.
-
-The results can vary depending on your terminal settings, they generally look better with a black or dark background.
+See [[Terminas#Graphics]] for further instructions.
 
 #### Q. I've used WordPerfect in the past, why is it not as blue as I remember?
 
