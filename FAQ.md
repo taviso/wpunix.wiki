@@ -130,7 +130,7 @@ Here are a few things to test, multiple users have reported that one of these ha
 
 You have disabled Background Color Erase, try enabling it with the `defbce` option.
 
-#### Q. Why is the Print Preview/View Document screen too small or too big?
+#### Q. Why is the Print Preview/View Document screen so small?
 
 WordPerfect uses an 800x270 resolution by default. That was a good choice for the DEC VT340 Hardware Terminal, but maybe not so good on a modern terminal emulator.
 
