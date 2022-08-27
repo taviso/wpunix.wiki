@@ -4,7 +4,7 @@ It can be tricky to get some terminals working with WordPerfect, this page conta
 
 Supported Feature Matrix.
 
-| Terminal                   |[🖥️](# "Basic text display functional.")|[🖨️](# "Major attributes displayed.")|[🖼️](# "Graphics features supported.")|[🖱️](# "Mouse input supported.")|[⌨️](# "Important key bindings functional.")|[🌎](# "i18n input/display working.")
+| Terminal                   |[🖥️](# "Text display and editing.")|[🖨️](# "Attributes and colors correctly displayed.")|[🖼️](# "Working graphics driver available.")|[🖱️](# "Mouse input supported.")|[⌨️](# "All major key bindings functional and mappable.")|[🌎](# "i18n input/display working.")
 |----------------------------|----|-----|----|-----|----|---
 | XTerm                      | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ 
 | Konsole                    | ✅ | ✅ | ✅ | [👷](# "Could be made to work") | ✅ | ✅
