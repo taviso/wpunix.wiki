@@ -129,3 +129,9 @@ Here are a few things to test, multiple users have reported that one of these ha
 #### Q. When using GNU screen, the background is sometimes not colored correctly.
 
 You have disabled Background Color Erase, try enabling it with the `defbce` option.
+
+#### Q. Why is the Print Preview/View Document screen too small or too big?
+
+WordPerfect uses an 800x270 resolution by default. That was a good choice for the DEC VT340 Hardware Terminal, but maybe not so good on a modern terminal emulator.
+
+You can make it bigger or smaller with with `grsutil`, see [[Terminal#Graphics]].
