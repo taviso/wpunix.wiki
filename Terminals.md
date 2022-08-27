@@ -70,7 +70,7 @@ If you see a picture of a rose, your terminal does support sixels and is ready t
 
 [[ https://user-images.githubusercontent.com/123814/186718703-78fb1adb-fb5f-4869-a871-df585e1222e7.png | width = 800px ]]
 
-If you don't see a rose, then sixels are not enabled and will not work in WordPerfect.
+If you don't see a rose, then sixels are not enabled and will not work in WordPerfect. Try the settings listed in Terminal Configuration for your terminal below.
 
 ## Terminal Configuration
 
