@@ -134,4 +134,4 @@ You have disabled Background Color Erase, try enabling it with the `defbce` opti
 
 WordPerfect uses an 800x270 resolution by default. That was a good choice for the DEC VT340 Hardware Terminal, but maybe not so good on a modern terminal emulator.
 
-You can make it bigger or smaller with with `grsutil`, see [[Terminal#Graphics]].
+You can make it bigger or smaller with with `grsutil`, see [[Terminals#Graphics]].
