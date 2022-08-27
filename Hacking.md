@@ -4,6 +4,8 @@ This page contains some hints on patching, hooking, debugging or extending word 
 
 It is possible to get debug symbols to help diagnose crashes or other problems. There is an article on how this works [here](http://lock.cmpxchg8b.com/symbols.html).
 
+This means that gdb can set breakpoints and show useful stack traces.
+
 # Hooking
 
 There is a simple x86 hooking library called libintercept that can be used to hook or replace any function within WordPerfect. This is useful to fix bugs or add or replace features.
