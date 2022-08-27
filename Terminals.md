@@ -90,7 +90,7 @@ You will need to open a new XTerm window, and then verify sixels work using the 
 
 The `vt340hi_sixel` driver is hardcoded to generate an 800x270 resolution image.
 
-This was a good choice on a [DEC VT340 Terminal](https://en.wikipedia.org/wiki/VT340), but may look a bit squished on a modern high resolution XTerm!
+This was a good choice on a [DEC VT340 Hardware Terminal](https://en.wikipedia.org/wiki/VT340), but may look a bit squished on a modern high resolution XTerm!
 
 It is possible to increase the resolution by modifying the graphic driver settings.
 
