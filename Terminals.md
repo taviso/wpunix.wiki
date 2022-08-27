@@ -41,7 +41,7 @@ Urxvt works perfectly, but does not support sixels.
 
 There are only two features that can use graphics, *View Document* <kbd>Shift</kbd>+<kbd>F7</kbd>,<kbd>6</kbd> and the *Equation Editor*, <kbd>Alt</kbd>+<kbd>F9</kbd>,<kbd>6</kbd>,<kbd>1</kbd>,<kbd>9</kbd>. In both cases, if graphics are not available they support a basic text fallback mode.
 
-# Supported Terminals
+## Supported Terminals
 
 Not all terminals support graphics, and even those that do might not understand any of the graphics formats supported by WordPerfect.
 
