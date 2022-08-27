@@ -1,5 +1,29 @@
 This page contains some hints on patching, hooking, debugging or extending word perfect.
 
+# Symbols
+
+It is possible to get debug symbols to help diagnose crashes or other problems. There is an article on how this works [here](http://lock.cmpxchg8b.com/symbols.html).
+
+# Hooking
+
+There is a simple x86 hooking library called libintercept that can be used to hook or replace any function within WordPerfect. This is useful to fix bugs or add or replace features.
+
+```c
+bool insert_function_redirect(void *function, void *redirect, uint32_t flags);
+bool remove_function_redirect(void *function);
+bool redirect_call_within_function(void *function, void *target, void *redirect);
+
+// Flags recognised by insert_function_redirect.
+enum {
+    HOOK_DEFAULT            = 0,
+    HOOK_REPLACE_FUNCTION   = (1 << 0),     // Replace call, don't hook.
+    HOOK_FASTCALL           = (1 << 1),     // Try to minimize damage to registers.
+};
+```
+
+In order to add your redirect, it needs to be added to `libwppatch.so`.
+
+
 # Printing
 
 There are three main components involved in printing, the print server `wpexc`, the print formatter `wpp` and the queue manager `wpq`. These three commands all need to work for any printer output to be produced. They communicate over a fifo called `/tmp/wpc-${HOSTNAME}/excmsg7`, and create various temporary files while working.
