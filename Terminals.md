@@ -1,4 +1,4 @@
-It can be tricky to get some terminals working perfectly with WordPerfect, this page contains configuration tips and troubleshooting steps.
+It can be tricky to get some terminals working with WordPerfect, this page contains configuration tips and troubleshooting steps.
 
 # Features
 
