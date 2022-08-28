@@ -53,7 +53,7 @@ In WordPerfect, navigate to `File > Setup > Display` and select `Graphics Screen
 
 From the list, choose `vt340hi_sixel`
 
-> FIXME: Add gif of enabling this.
+![graphics](https://user-images.githubusercontent.com/123814/187058150-4076c471-2736-42d0-a6f5-34c377027543.gif)
 
 ## Testing Sixels
 
