@@ -122,7 +122,7 @@ xwininfo: Window id: 0x400377 "Terminal"
 
 ```
 
-The `resize increment` figures are necessary to figure out how many pixels in a character cell, in this case you can see it's 6x13.
+The `resize increment` figures are necessary to figure out how many pixels in a character cell, in this case you can see it's 13x26.
 
 Now enter this command:
 
