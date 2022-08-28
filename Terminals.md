@@ -39,7 +39,7 @@ Urxvt works perfectly, but does not support sixels.
 
 # Graphics
 
-There are only two features that can use graphics, *View Document* <kbd>Shift</kbd>+<kbd>F7</kbd>,<kbd>6</kbd> and the *Equation Editor*, <kbd>Alt</kbd>+<kbd>F9</kbd>,<kbd>6</kbd>,<kbd>1</kbd>,<kbd>9</kbd>. In both cases, if graphics are not available they support a basic text fallback mode.
+There are only three features that can use graphics, *View Document* <kbd>Shift</kbd>+<kbd>F7</kbd>,<kbd>6</kbd> the *Equation Editor* <kbd>Alt</kbd>+<kbd>F9</kbd>,<kbd>6</kbd>,<kbd>1</kbd>,<kbd>9</kbd>, and the *Graphics Editor* kbd>Alt</kbd>+<kbd>F9</kbd>,<kbd>1</kbd>,<kbd>9</kbd>. In all cases, if graphics are not available they support a basic text fallback mode.
 
 ## Supported Terminals
 
