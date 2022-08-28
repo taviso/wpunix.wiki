@@ -148,8 +148,6 @@ WordPerfect stores the graphics settings in `.GRS` files, the default is `/opt/w
 
 There is an experimental tool called `grsutil` to edit some of the known values in this file.
 
-> Note: Only set one option at a time and see if it works!
-
 ###### Horizontal Resolution
 
 To adjust the horizontal resolution, do this as root:
