@@ -140,7 +140,7 @@ You can make it bigger or smaller with with `grsutil`, see [[Terminals#Graphics]
 
 #### Q. What image format should I use for graphic figures?
 
-It might sound odd, but the best supported format is `XWD`, the format used for screenshots by the standard `xwd(1)` utility.
+It might sound odd, but the best supported format is `XWD`, the format used for screenshots by the standard [xwd(1)](https://en.wikipedia.org/wiki/Xwd) utility.
 
 You can convert any other format to XWD with ImageMagick like this:
 
