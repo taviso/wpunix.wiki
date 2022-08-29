@@ -150,7 +150,7 @@ $ convert -colors 256 yourfile.png xwd:graphic.xwd
 
 > Note: The `-colors 256` is important, as WordPerfect will reject anything higher than 8bit color images (lower is fine).
 
-If this is not acceptable because of the degraded image quality, you should use *Encapsulated Postscript*, `EPS`. ImageMagick can convert any image format to EPS.
+If this is not acceptable because of the degraded image quality, you should use *Encapsulated Postscript*, `EPS`. ImageMagick can convert any image format to EPS without loss in quality.
 
 EPS cannot be displayed on print previews or in the graphics editor, but will be passed through to the printer without any reduction in quality.
 
