@@ -145,7 +145,7 @@ It might sound odd, but the best supported format is `XWD`, the format used for 
 You can convert any other format to XWD with ImageMagick like this:
 
 ```
-$ convert -colors 256 yourfile.png xwd:graphic.xwd`
+$ convert -colors 256 yourfile.png xwd:graphic.xwd
 ```
 
 > Note: The `-colors 256` is important, as WordPerfect will reject anything over 8bit color images (lower is fine).
