@@ -148,7 +148,7 @@ You can convert any other format to XWD with ImageMagick like this:
 $ convert -colors 256 yourfile.png xwd:graphic.xwd
 ```
 
-> Note: The `-colors 256` is important, as WordPerfect will reject anything over 8bit color images (lower is fine).
+> Note: The `-colors 256` is important, as WordPerfect will reject anything higher than 8bit color images (lower is fine).
 
 If this is not acceptable because of the degraded image quality, you should use *Encapsulated Postscript*, `EPS`. ImageMagick can convert any image format to EPS.
 
