@@ -140,6 +140,20 @@ You can make it bigger or smaller with with `grsutil`, see [[Terminals#Graphics]
 
 #### Q. What image format should I use for graphic figures?
 
-PCX format images seem to work best, you can convert them with ImageMagick.
+It might sound odd, but the best supported format is `XWD`, the format used for screenshots by the standard `xwd(1)` utility.
 
-You can use a commandline like `convert -alpha remove -colors 256 yourfile.png pcx:graphic.pcx`
+You can convert any other format to XWD with ImageMagick like this:
+
+```
+$ convert -colors 256 yourfile.png xwd:graphic.xwd`
+```
+
+> Note: The `-colors 256` is important, as WordPerfect will reject anything over 8bit color images (lower is fine).
+
+If this is not acceptable because of the degraded image quality, you should use *Encapsulated Postscript*, `EPS`. ImageMagick can convert any image format to EPS.
+
+EPS cannot be displayed on print previews or in the graphics editor, but will be passed through to the printer without any reduction in quality.
+
+You can still rotate and scale EPS images in the graphics editor, but it will just show a placeholder image.
+
+
