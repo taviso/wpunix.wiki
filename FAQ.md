@@ -115,7 +115,7 @@ You can track progress on this bug [here](https://github.com/microsoft/terminal/
 
 Yes! You can use [mactool](https://github.com/taviso/wpunix/tree/main/macro#mactool), then use any editor you like (vim, emacs, etc).
 
-See [[Advanced Macro Programming]].
+See [[Macro Programming]].
 
 #### Q. Why do I see small visual glitches when using the sixel driver?
 
