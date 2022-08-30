@@ -13,7 +13,7 @@ It also allows you to use a regular text editor, rather than using the limited b
 |------------------------------------------|-------------------------------------|
 | `$(name)`                                | `{VARIABLE}name~`                   |
 | `for(var, start, stop, step) ... endfor` | `{FOR}var~start~stop~step~...~~`    |
-| `require(STATE_NORMAL)                   | `{IF}{STATE}&4=0~{QUIT}{END IF}`    |
+| `require(STATE_NORMAL)`                  | `{IF}{STATE}&4=0~{QUIT}{END IF}`    |
 
 ## Examples
 
