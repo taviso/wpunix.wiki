@@ -9,13 +9,11 @@ The `mactool` utility introduces an optional new macro syntax that attempts to s
 It also allows you to use a regular text editor, rather than using the limited built-in editor.
 
 
-| Statement                             | Is equivalent to...                 |  
-|---------------------------------------|-------------------------------------|
-| `$(name)`                             | `{VARIABLE}name~`                   |
-| `len(var)`                            | `{LEN}var~`                         |
-| `assign(var, expr)`                   | `{ASSIGN}var~expr~`                 |
-| `call(label)`                         | `{CALL}label~`                      |
-| `for(var,start,stop,step) ... endfor` | `{FOR}var~start~stop~step~ ... ~~`  |
+| Statement                                | Is equivalent to...                 |  
+|------------------------------------------|-------------------------------------|
+| `$(name)`                                | `{VARIABLE}name~`                   |
+| `for(var, start, stop, step) ... endfor` | `{FOR}var~start~stop~step~...~~`    |
+| `require(STATE_NORMAL)                   | `{IF}{STATE}&4=0~{QUIT}{END IF}`    |
 
 ## Examples
 
