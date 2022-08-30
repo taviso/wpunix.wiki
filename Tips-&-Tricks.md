@@ -2,7 +2,7 @@ A collection of helpful tips and tricks.
 
 ##### Saving Common Phrases
 
-If you're writing a document for *Generic Company Incorporated*, you will probably use that phrase a lot. You can save yourself some keystrokes by saving long phrases like this to a variable.
+If you're writing a document for *Generic Company Incorporated*, you will probably type that company name a lot. You can save yourself some keystrokes by saving long phrases like this to a variable.
 
 You can save up to 10 different phrases to <kbd>Ctrl</kbd>+<kbd>0</kbd>..<kbd>9</kbd> for quick entry.
 
