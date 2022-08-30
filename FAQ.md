@@ -156,5 +156,5 @@ EPS cannot be displayed on print previews or in the graphics editor, but will be
 
 You can still rotate and scale EPS images in the graphics editor, but it will just show a placeholder image.
 
-> Note: You can add graphs from your [Lotus 1-2-3](https://github.com/taviso/123elf) worksheets, simply save them in `.CGM` format from the `/Graph Save` menu.
+> Note: You can add graphs created from your [Lotus 1-2-3](https://github.com/taviso/123elf) worksheets, simply save them in `.CGM` format from the `/Graph Save` menu.
 
