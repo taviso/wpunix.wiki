@@ -6,7 +6,7 @@ If you're writing a document for *Generic Company Incorporated*, you will probab
 
 You can save up to 10 different phrases to <kbd>Alt</kbd>+<kbd>0</kbd>..<kbd>9</kbd> for quick entry.
 
-1. Press <kbd>Alt</kbd>+<kbd>PgUp</kbd>.
+1. Press <kbd>Ctrl</kbd>+<kbd>PgUp</kbd>.
 2. When prompted for a variable enter any single number, e.g. <kbd>1</kbd>.
 3. When prompted for a value, enter *Generic Company Incorporated*.
 
