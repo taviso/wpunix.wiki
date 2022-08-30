@@ -140,7 +140,7 @@ You can make it bigger or smaller with with `grsutil`, see [[Terminals#Graphics]
 
 #### Q. What image format should I use for graphic figures?
 
-It might sound odd, but the best supported format is `XWD`, the format used for screendumps by the standard [xwd(1)](https://en.wikipedia.org/wiki/Xwd) utility.
+It might sound odd, but the best supported bitmap format is `XWD`, the format used for screendumps by the standard [xwd(1)](https://en.wikipedia.org/wiki/Xwd) utility.
 
 You can convert any other format to XWD with ImageMagick like this:
 
@@ -156,4 +156,5 @@ EPS cannot be displayed on print previews or in the graphics editor, but will be
 
 You can still rotate and scale EPS images in the graphics editor, but it will just show a placeholder image.
 
+You can add graphs from your [Lotus 1-2-3](https://github.com/taviso/123elf) worksheets, simply save them in `.CGM` format from the `/Graph Save` menu.
 
