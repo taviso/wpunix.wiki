@@ -33,7 +33,7 @@ By default, the status line shows the current cursor position in inches. If you 
 
 ##### Digraphs and Diacritics
 
-You can insert any character from the WordPerfect character set by entering the code from Appendix P into Compose <kbd>Ctrl</kbd>+<kbd>V</kbd>. However, there are also several *digraphs* and *diacritics* -- easy to remember sequences for common character codes.
+You can insert any character from the WordPerfect character set by entering the code from **Appendix P** into *Compose* <kbd>Ctrl</kbd>+<kbd>V</kbd>. However, there are also several *digraphs* and *diacritics* -- easy to remember sequences for common character codes.
 
 Here are some of the sequences you can type into Compose:
 
