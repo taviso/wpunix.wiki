@@ -31,3 +31,21 @@ If you like dot leaders, there is a quick keystroke to insert them, use <kbd>Alt
 
 By default, the status line shows the current cursor position in inches. If you prefer line numbers, select `File > Setup > Environment > Units of Measure` and set `Status Line Display` to `u`.
 
+##### Digraphs and Diacritics
+
+You can insert any character from the WordPerfect character set by entering the code from Appendix P into Compose <kbd>Ctrl</kbd>+<kbd>V</kbd>. However, there are also several *digraphs* and *diacritics* -- easy to remember sequences for common character codes.
+
+Here are some of the sequences you can type into Compose:
+
+| Code | Result |
+|------|--------|
+| `'e` | é      |
+| `ss` | ß      |
+| `/4` | ¼      |
+| `/2` | ½      |
+| `**` | ●      |
+| `co` | ©      |
+
+There are many more, see the chapter on *Compose* in the manual.
+
+
