@@ -37,15 +37,15 @@ You can insert any character from the WordPerfect character set by entering the 
 
 Here are some of the sequences you can type into Compose:
 
-| Code | Result |
-|------|--------|
-| `'e` | é      |
-| `ss` | ß      |
-| `/4` | ¼      |
-| `/2` | ½      |
-| `**` | ●      |
-| `co` | ©      |
+| Code | Result | Code | Result |
+|------|--------|------|--------|
+| `'e` | é      | `tm` | ™      |
+| `ss` | ß      | `ro` | ®      |
+| `/4` | ¼      | `m-` | —      |
+| `/2` | ½      | `L-` | £      |
+| `**` | ●      | `Y=` | ¥      |
+| `co` | ©      | `"u` | ü      |
 
-There are many more, see the chapter on *Compose* in the manual.
+There are many more, and many of the diacritics (",',~) work on many characters. See the chapter on *Compose* in the manual.
 
 
