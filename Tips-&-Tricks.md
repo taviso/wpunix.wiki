@@ -26,3 +26,8 @@ You can now press <kbd>Alt</kbd>+<kbd>1</kbd> and *Generic Company Incorporated*
 ```
 
 If you like dot leaders, there is a quick keystroke to insert them, use <kbd>Alt</kbd>+<kbd>F6</kbd>,<kbd>Alt</kbd>+<kbd>F6</kbd>.
+
+##### Line Numbers
+
+By default, the status line shows the current cursor position in inches. If you prefer line numbers, select `File > Setup > Environment > Units of Measure` and set `Status Line Display` to `u`.
+
