@@ -13,3 +13,16 @@ You can save up to 10 different phrases to <kbd>Alt</kbd>+<kbd>0</kbd>..<kbd>9</
 You can now press <kbd>Alt</kbd>+<kbd>1</kbd> and *Generic Company Incorporated* will be inserted into your document.
 
 > Note: These variables are temporary and not saved when you exit WordPerfect.
+
+##### Quick Dot Leaders
+
+*Dot leaders* are the the rows of dots that make itemized lists and indexes easier to read.
+
+```
+     Tips. . . . . . . . . . . . . . . . . . . . . . . Pages 13,14,18
+     Tricks. . . . . . . . . . . . . . . . . . . . . . . .Pages 22,37
+     Miscellaneous . . . . . . . . . . . . . . . . . . . . . .See foo
+     Other . . . . . . . . . . . . . . . . . . . . . . . . . .Page 54
+```
+
+If you like dot leaders, there is a quick keystroke to insert them, use <kbd>Alt</kbd>+<kbd>F6</kbd>,<kbd>Alt</kbd>+<kbd>F6</kbd>.
