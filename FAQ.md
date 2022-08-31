@@ -150,18 +150,17 @@ $ convert -colors 256 yourfile.png xwd:graphic.xwd
 
 > Note: The `-colors 256` is important, as WordPerfect will reject anything higher than 8bit color images (lower is fine).
 
-If this is not acceptable because of the reduced color space, you should use *Encapsulated Postscript*, `EPS`. ImageMagick can convert any image format to EPS without any loss in quality, and the image data is passed through directly to the printer or output file.
+If this is not acceptable because of the reduced color space, you should use *Encapsulated Postscript*, `EPS`.
+
+ImageMagick can convert any image format to EPS without any loss in quality, and WordPerfect will pass the data directly to the printer or output file.
 
 You can rotate and scale EPS images in the graphics editor, but it will just show a placeholder image by default.
 
-If you would like to see a preview image instead of the placeholder, you can use a command like this:
+If you would like to see a preview image in WordPerfect instead of the placeholder, it is possible to add a thumbnail using a command like this:
 
 ```
 $ epstool -tg --device tiffgray graphic.eps graphic.eps
 ```
-
-The preview is just a thumbnail to help you arrange the figures on your document, the original high-quality data will be used in the final output.
-
 
 > Note: You can add graphs created from your [Lotus 1-2-3](https://github.com/taviso/123elf) worksheets, simply save them in `.CGM` format from the `/Graph Save` menu.
 
