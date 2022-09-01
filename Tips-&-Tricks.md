@@ -46,6 +46,6 @@ Here are some of the sequences you can type into Compose:
 | `**` | ●      | `Y=` | ¥      |
 | `co` | ©      | `"u` | ü      |
 
-There are many more, and many of the diacritics (",',~) work on many characters. See the chapter on *Compose* in the manual.
+There are many more, and many of the diacritics (`"`,`'`,`~`) work on many characters. See the chapter on *Compose* in the manual.
 
 
