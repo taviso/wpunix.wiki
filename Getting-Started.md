@@ -103,9 +103,9 @@ WordPerfect uses invisible codes to format your document, similar to HTML tags. 
 
 # Spelling and Grammar
 
-WordPerfect has built-in spellcheck, thesaurus and grammar checking. You can access them from the `Tools` menu, and choose to check the whole document or individual words or paragraphs.
+WordPerfect has built-in spelling and grammar checking. You can access them from the `Tools` menu, and choose to check the whole document or individual words or paragraphs.
 
-> Tip: The thesaurus allows you browse replacement words by repeatedly choosing from different candidates!
+There is also a built-in thesaurus that allows you browse replacement words by repeatedly choosing from different candidates.
 
 ![thesaurus](https://user-images.githubusercontent.com/123814/188775253-78742e7d-269f-4916-b493-411c5c208b33.gif)
 
