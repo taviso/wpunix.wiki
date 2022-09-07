@@ -101,6 +101,15 @@ You can have multiple documents open simultaneously, switch between them with <k
 
 WordPerfect uses invisible codes to format your document, similar to HTML tags. You can use the reveal codes feature to browse and edit the codes, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F3</kbd>.
 
+# Spelling and Grammar
+
+WordPerfect has built-in spellcheck, thesaurus and grammar checking. You can access them from the `Tools` menu, and choose to check the whole document or individual words or paragraphs.
+
+> Tip: The thesaurus allows you browse replacement words by repeatedly choosing from different candidates!
+
+![thesaurus](https://user-images.githubusercontent.com/123814/188775253-78742e7d-269f-4916-b493-411c5c208b33.gif)
+
+
 # Files
 
 Use `File > Retrieve` to load a document into WordPerfect. You can press <kbd>F5</kbd> at the prompt to open a directory browser that allows you to navigate, open and  search your documents.
