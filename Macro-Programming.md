@@ -8,7 +8,6 @@ The `mactool` utility introduces an optional new macro syntax that attempts to s
 
 It also allows you to use a regular text editor, rather than using the limited built-in editor.
 
-
 | Statement                                | Is equivalent to...                 |  
 |------------------------------------------|-------------------------------------|
 | `$(name)`                                | `{VARIABLE}name~`                   |
