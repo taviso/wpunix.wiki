@@ -14,7 +14,7 @@ It also allows you to use a regular text editor, rather than using the limited b
 | `$(name)`                                | `{VARIABLE}name~`                   |
 | `require(STATE_NORMAL)`                  | `{IF}{STATE}&4=0~{QUIT}{END IF}`    |
 | `msgpos(x,y)`                            | `{^P}♪♣`                            |
-
+| `attron(MSG_BOLD)`                       | `{^N}{^L}`
 
 ## Examples
 
