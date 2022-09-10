@@ -52,5 +52,5 @@ There are many more, and many of the diacritics (`"`,`'`,`~`) work on many chara
 
 It isn't usually possible to print the contents of the *Reveal Codes* window, but you might want to do that if you're creating documentation or reference templates.
 
-There is a macro that comes with WordPerfect to accomplish this, press <kbd>Ctrl</kbd>+<kbd>F10</kbd> and type `codes`. A new document will be created with the codes visible as normal text.
+There is a macro that comes with WordPerfect to accomplish this, press <kbd>Alt</kbd>+<kbd>F10</kbd> and type `codes`. A new document will be created with the codes visible as normal text.
 
