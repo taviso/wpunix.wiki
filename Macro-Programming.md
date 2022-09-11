@@ -55,6 +55,21 @@ endfor
 
 There are more examples available in the [macrotool](https://github.com/taviso/wpunix/tree/main/macro) directory.
 
+## Functions
+
+In traditional macros, functions exist but there is no concept of return code or parameters, and although they can be declared anywhere, they're usually declared at the end to avoid an unwanted initial execution.
+
+These problems have been mitigated in the modern syntax, where `call()` now allows parameters, and `return()` can include a value.
+
+```cpp
+function(myfunction,
+    $pop(message)
+    `You passed: $(message)`
+)
+
+call(myfunction, `test`)
+```
+
 ## Quoting Rules
 
 ### Whitespace
