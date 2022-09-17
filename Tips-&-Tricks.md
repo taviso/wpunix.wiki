@@ -54,3 +54,8 @@ It isn't usually possible to print the contents of the *Reveal Codes* window, bu
 
 There is a macro that comes with WordPerfect to accomplish this, press <kbd>Alt</kbd>+<kbd>F10</kbd> and type `codes`. A new document will be created with the codes visible as normal text.
 
+##### Home, Home, or Home?
+
+There is a subtle difference between <kbd>Home</kbd><kbd>Home</kbd><kbd>↑</kbd> and <kbd>Home</kbd><kbd>Home</kbd><kbd>Home</kbd><kbd>↑</kbd>.
+
+The former moves the cursor to the beginning of the document *after* any initial codes, while the latter moves *before* any initial codes.
