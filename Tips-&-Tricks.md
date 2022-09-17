@@ -59,3 +59,10 @@ There is a macro that comes with WordPerfect to accomplish this, press <kbd>Alt<
 There is a subtle difference between <kbd>Home</kbd><kbd>Home</kbd><kbd>↑</kbd> and <kbd>Home</kbd><kbd>Home</kbd><kbd>Home</kbd><kbd>↑</kbd>.
 
 The former moves the cursor to the beginning of the document *after* any initial codes, while the latter moves *before* any initial codes.
+
+##### Windows Search
+
+If you use Windows *and* Linux, you can have Windows automatically index your WordPerfect documents so that you can find them from Windows Explorer or the Start Menu.
+
+Try installing [wpdfilter](https://github.com/taviso/wpdfilter).
+
