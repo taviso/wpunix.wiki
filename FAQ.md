@@ -166,3 +166,8 @@ $ epstool -tg --device tiffgray graphic.eps graphic.eps
 
 > Note: You can add graphs created from your [Lotus 1-2-3](https://github.com/taviso/123elf) worksheets, simply save them in `.CGM` format from the `/Graph Save` menu.
 
+#### Q. I accidentally pressed F9, how do I clear the Status prompt?
+
+From WordPerfect Magazine, June 1990:
+
+> Once `End Field` (<kbd>F9</kbd>) is pressed, WordPerfect thinks that you're creating a secondary file and begins keeping track of how many fields you're creating. To clear `Field: 1` off your status line press <kbd>Home</kbd>,<kbd>Home</kbd>,<kbd>↑</kbd>, then <kbd>Ctrl</kbd>+<kbd>Home</kbd> twice.
