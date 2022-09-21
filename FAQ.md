@@ -171,3 +171,12 @@ $ epstool -tg --device tiffgray graphic.eps graphic.eps
 From WordPerfect Magazine, June 1990:
 
 > Once `End Field` (<kbd>F9</kbd>) is pressed, WordPerfect thinks that you're creating a secondary file and begins keeping track of how many fields you're creating. To clear `Field: 1` off your status line press <kbd>Home</kbd>,<kbd>Home</kbd>,<kbd>↑</kbd>, then <kbd>Ctrl</kbd>+<kbd>Home</kbd> twice.
+
+#### Q. Can I include some PostScript in my document?
+
+Yes, use `Printer Command`, <kbd>Shift</kbd>+<kbd>F8</kbd>,<kbd>4</kbd>,<kbd>6</kbd>,<kbd>2</kbd>.
+
+You can insert a file, or a short string.
+
+This might be useful to include a watermark, special characters, and so on.
+
