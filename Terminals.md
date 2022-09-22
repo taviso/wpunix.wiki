@@ -13,30 +13,6 @@ Supported Feature Matrix.
 | Windows Terminal           | [⚠️](# "Only working in Beta/Preview") | ✅ | ❌ | [👷](# "Could be made to work") | ✅ | ✅
 | GNU Screen                 | ✅ | ✅ | ❌ | ❌ | ✅ | ✅
 
-# Configuration
-
-## XTerm
-
-XTerm is the gold standard and recommended terminal for use with WordPerfect. It's highly compatible, configurable and feature rich.
-
-## GNU screen
-
-GNU screen works well, but requires `Background Color Erase`, which is not enabled by default.
-
-## Gnome Terminal
-
-Gnome Terminal works perfectly, but does not support sixels.
-
-## Windows Terminal
-
-The stable version of Windows Terminal does not work reliably, because of missing IRM emulation (Insert Replace Mode).
-
-Windows Terminal Preview, available from the Windows Store, does appear to be functional.
-
-## Urxvt
-
-Urxvt works perfectly, but does not support sixels.
-
 # Graphics
 
 There are only three features that can use graphics, *View Document* <kbd>Shift</kbd>+<kbd>F7</kbd>,<kbd>6</kbd> the *Equation Editor* <kbd>Alt</kbd>+<kbd>F9</kbd>,<kbd>6</kbd>,<kbd>1</kbd>,<kbd>9</kbd>, and the *Graphics Editor* <kbd>Alt</kbd>+<kbd>F9</kbd>,<kbd>1</kbd>,<kbd>9</kbd>. In all cases, if graphics are not available they support a basic text fallback mode.
