@@ -66,3 +66,8 @@ If you use Windows *and* Linux, you can have Windows automatically index your Wo
 
 Try installing [wpdfilter](https://github.com/taviso/wpdfilter).
 
+#### PDF Links and Annotations
+
+You can insert links and annotations into the resulting PDF, press <kbd>Alt</kbd>+<kbd>F10</kbd> and enter `pdfmark`.
+
+You can insert a code that names the current location in the output PDF, and then link to those locations.
