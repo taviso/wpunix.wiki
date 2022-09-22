@@ -72,4 +72,6 @@ If you're producing a PDF, you can insert links and annotations for your readers
 
 To do this, press <kbd>Alt</kbd>+<kbd>F10</kbd> and enter `pdfmark`.
 
-You can insert a code that names the current location in the output PDF, and then link to those locations from other locations in the document.
+You can insert a code that names the current location in the output PDF, and then link to that location from anywhere else in the document.
+
+> Note: This feature is experimental, please report any issues!
