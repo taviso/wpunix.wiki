@@ -66,7 +66,7 @@ If you use Windows *and* Linux, you can have Windows automatically index your Wo
 
 Try installing [wpdfilter](https://github.com/taviso/wpdfilter).
 
-#### PDF Links and Annotations
+##### PDF Links and Annotations
 
 If you're producing a PDF, you can insert links and annotations for your readers. For example, you can make `See page 6` a clickable link to page 6.
 
