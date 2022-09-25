@@ -32,7 +32,7 @@ You can also select `Layout > Align > Hard Page` from the menu.
 
 The WordPerfect documentation refers to <kbd>Ctrl</kbd>+<kbd>Enter</kbd>, but for historical reasons many terminals do not differentiate between <kbd>Enter</kbd> and <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 
-If you're using XTerm, you can work around this by adding a setting like this to your `.Xresources`:
+If you're using XTerm and would prefer to use <kbd>Ctrl</kbd>+<kbd>Enter</kbd>, you can work around this by adding a setting like this to your `.Xresources`:
 
 ```
 XTerm*vt100.translations: #override            \n\
