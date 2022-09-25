@@ -185,9 +185,11 @@ You can insert a file, or a short string.
 
 This might be useful to include a watermark, special characters, and so on.
 
-#### Q. Why can't I bind Ctrl-I in Keyboard Layout?
+#### Q. Why can't I bind Ctrl-I or Ctrl-J in Keyboard Layout?
 
-The sequence <kbd>Ctrl</kbd>+<kbd>I</kbd> is indistinguishable from <kbd>Tab</kbd> in terminal applications, so it's not possible to bind them to different actions.
+The sequence <kbd>Ctrl</kbd>+<kbd>I</kbd> is indistinguishable from <kbd>Tab</kbd> in terminal applications, so it's not possible to bind it to different actions.
+
+This is also true for <kbd>Ctrl</kbd>+<kbd>J</kbd> and <kbd>Enter</kbd>.
 
 However, there is a workaround.
 
@@ -199,3 +201,9 @@ XTerm*vt100.translations:   #override       \n\
 ```
 
 > Note: You can use any other sequence.
+
+The sequences <kbd>Ctrl</kbd>+<kbd>S</kbd> and <kbd>Ctrl</kbd>+<kbd>Q</kbd> are a bit different, they're usually reserved by the terminal driver.
+
+If you don't usually use them, you can simply add `stty stop undef` and `stty start undef` to your `~/.profile` to make those keys available to applications.
+
+Alternatively, you can also use XTerm translations.
