@@ -68,7 +68,7 @@ Pressing <kbd>Home</kbd> followed by any direction moves to the edge of the scre
 
 You can jump to any page by pressing <kbd>Ctrl</kbd>+<kbd>Home</kbd> and entering a page number. If you enter a *letter* or punctuation, you will jump ahead to the next occurrence. For example, <kbd>Ctrl</kbd>+<kbd>Home</kbd><kbd>.</kbd> will jump to the end of the sentence.
 
-> Tip: You can undo your last `GoTo` operation, just press <kbd>Ctrl</kbd>+<kbd>Home</kbd><kbd>Ctrl</kbd>+<kbd>Home</kbd>.
+> Tip: You can undo your last `GoTo` operation, just press <kbd>Ctrl</kbd>+<kbd>Home</kbd> twice.
 
 ## Searching
 
@@ -85,7 +85,6 @@ If your search contains only lowercase letters, it will be case insensitive. If 
 - There is a wildcard operator, press <kbd>Ctrl</kbd>+<kbd>V</kbd>,<kbd>Ctrl</kbd>+<kbd>X</kbd> and a **^X** character will be entered.
   The **^X** can represent any single character. For example, *d*^X*sh* will match *dish* and *dash*, but not *demolish*.
 - Just press <kbd>F2</kbd><kbd>F2</kbd> to repeat the last search.
-- You can search for WordPerfect codes, just enter them as you would normally. For example, you could search for bold text by pressing <kbd>F6</kbd>.
 
 ## Blocks
 
