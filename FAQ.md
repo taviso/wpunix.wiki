@@ -28,9 +28,16 @@ These are graphical Word Processors that cannot work in a terminal. WordPerfect 
 
 Try <kbd>Alt</kbd>+<kbd>Enter</kbd>, or if that keybinding is reserved on your system try <kbd>Esc</kbd>+<kbd>Enter</kbd>.
 
+You can also select `Layout > Align > Hard Page` from the menu.
+
 The WordPerfect documentation refers to <kbd>Ctrl</kbd>+<kbd>Enter</kbd>, but for historical reasons many terminals do not differentiate between <kbd>Enter</kbd> and <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 
-You can also select `Layout > Align > Hard Page` from the menu.
+If you're using XTerm, you can work around this by adding a setting like this to your `.Xresources`:
+
+```
+XTerm*vt100.translations: #override            \n\
+    ! ^<Key>Return:       string("\033\015")   \n
+```
 
 #### Q. I have created two columns but cannot move between them?
 
@@ -178,3 +185,17 @@ You can insert a file, or a short string.
 
 This might be useful to include a watermark, special characters, and so on.
 
+#### Q. Why can't I bind Ctrl-I in Keyboard Layout?
+
+The sequence <kbd>Ctrl</kbd>+<kbd>I</kbd> is indistinguishable from <kbd>Tab</kbd>, so it's not possible to bind them to different actions.
+
+However, there is a workaround.
+
+If you're using XTerm, you could add something like this to your `.Xresources`
+
+```
+XTerm*vt100.translations:   #override       \n\
+     ^<Key>I:               string("\014") 
+```
+
+> Note: You can use any other sequence.
