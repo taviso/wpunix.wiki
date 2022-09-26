@@ -94,7 +94,7 @@ To disable mouse support by default, add `XTerm*allowMouseOps: false` to your `.
 
 2. Alternatively, add `export WPTERM=xterm-nomouse` to your `.bashrc`.
 
-#### Q. I need typographic, or "smart" quotes, how do I enable them?
+#### Q. I need typographic or "smart" quotes, how do I enable them?
 
 There is a macro included in the distribution to achieve this.
 
