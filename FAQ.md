@@ -187,7 +187,7 @@ This might be useful to include a watermark, special characters, and so on.
 
 #### Q. Why can't I bind Ctrl-I or Ctrl-J in Keyboard Layout?
 
-The sequence <kbd>Ctrl</kbd>+<kbd>I</kbd> is indistinguishable from <kbd>Tab</kbd> in terminal applications, so it's not possible to bind it to different actions.
+The sequence <kbd>Ctrl</kbd>+<kbd>I</kbd> is indistinguishable from <kbd>Tab</kbd> in terminal applications, so it's not possible to bind it to anything other than <kbd>Tab</kbd>.
 
 This is also true for <kbd>Ctrl</kbd>+<kbd>J</kbd> and <kbd>Enter</kbd>.
 
