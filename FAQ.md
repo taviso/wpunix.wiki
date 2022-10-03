@@ -202,8 +202,6 @@ XTerm*vt100.translations:   #override       \n\
 
 > Note: You can use any other sequence.
 
-The sequences <kbd>Ctrl</kbd>+<kbd>S</kbd> and <kbd>Ctrl</kbd>+<kbd>Q</kbd> are a bit different, they're usually reserved by the terminal driver.
+The sequences <kbd>Ctrl</kbd>+<kbd>S</kbd> and <kbd>Ctrl</kbd>+<kbd>Q</kbd> are a bit different, they're reserved by the terminal driver.
 
 If you don't usually use them, you can simply add `stty stop undef` and `stty start undef` to your `~/.profile` to make those keys available to applications.
-
-Alternatively, you can also use XTerm translations.
