@@ -147,6 +147,8 @@ You can make it bigger or smaller with with `grsutil`, see [[Terminals#Graphics]
 
 #### Q. What image format should I use for graphic figures?
 
+WordPerfect has limited support for modern graphics formats, but you can convert your files to a supported format with ImageMagick.
+
 It might sound odd, but the best supported bitmap format is `XWD`, the format used for screendumps by the standard [xwd(1)](https://en.wikipedia.org/wiki/Xwd) utility.
 
 You can convert any other format to XWD with ImageMagick like this:
@@ -169,7 +171,7 @@ If you would like to see a preview image in WordPerfect instead of the placehold
 $ epstool -tg --device tiffgray graphic.eps graphic.eps
 ```
 
-> Note: You can add graphs created from your [Lotus 1-2-3](https://github.com/taviso/123elf) worksheets, simply save them in `.CGM` format from the `/Graph Save` menu.
+If you're trying to create graphs using [Lotus 1-2-3](https://github.com/taviso/123elf), simply save them in `.CGM` format from the `/Graph Save` menu, WordPerfect has native support for these files.
 
 #### Q. I accidentally pressed F9, how do I clear the Status prompt?
 
