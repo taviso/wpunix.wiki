@@ -207,3 +207,15 @@ XTerm*vt100.translations:   #override       \n\
 The sequences <kbd>Ctrl</kbd>+<kbd>S</kbd> and <kbd>Ctrl</kbd>+<kbd>Q</kbd> are a bit different, they're reserved by the terminal driver.
 
 If you don't usually use them, you can simply add `stty stop undef` and `stty start undef` to your `~/.profile` to make those keys available to applications.
+
+#### Q. What does it mean if the filename is displayed in brackets?
+
+The file is in use, so `wp` opened it read only. This means that either you or another user has the file open in a different terminal.
+
+WordPerfect uses advisory locks, see `flock(2)`. Yu can use the standard utility `lslocks` to see who holds the lock.
+
+If you don't like this feature, it can be disabled by running `touch /opt/wp80/shlib10/.WP.NO_FLOCK` as root. 
+
+
+
+
