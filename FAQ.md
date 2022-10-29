@@ -212,7 +212,7 @@ If you don't usually use them, you can simply add `stty stop undef` and `stty st
 
 The file is in use, so `wp` opened it read only. This means that either you or another user has the file open in a different terminal.
 
-WordPerfect uses advisory locks, see `flock(2)`. Yu can use the standard utility `lslocks` to see who holds the lock.
+WordPerfect uses advisory locks, see `flock(2)`. You can use the standard utility `lslocks` to see who holds the lock.
 
 If you don't like this feature, it can be disabled by running `touch /opt/wp80/shlib10/.WP.NO_FLOCK` as root. 
 
