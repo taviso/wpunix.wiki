@@ -4,7 +4,13 @@ This page contains some hints on patching, hooking, debugging or extending word 
 
 It is possible to get debug symbols to help diagnose crashes or other problems. There is an article on how this works [here](http://lock.cmpxchg8b.com/symbols.html).
 
-This means that gdb can set breakpoints and show useful stack traces.
+This means that `gdb` can set breakpoints and show useful stack traces.
+
+In order to use this, download the `wordperfect8-dbg.tar.gz` package from the most recent release, and then type a command like this into `gdb`:
+
+```
+(gdb) add-symbol-file /path/to/wp.dbg
+```
 
 # Hooking
 
