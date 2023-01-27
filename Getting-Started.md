@@ -38,7 +38,7 @@ If you plan to create macros or rebind keys, you will also want to set your macr
 
 You can bind keys in WordPerfect to almost any function, or even macros.
 
-If you've never used WordPerfect before, you might prefer to start with the `cua` layout. The `cua` layout uses some shortcuts you might already be used to, such as <kbd>Ctrl</kbd>+<kbd>C</kbd> for *Copy*, <kbd>Ctrl</kbd>+<kbd>V</kbd> for *Paste* and <kbd>Ctrl</kbd>+<kbd>A</kbd> for *Select All*.
+If you've never used WordPerfect before, you might prefer to start with the `cua` layout. The `cua` layout uses some [[shortcuts|Keybindings#cua]] you might already be used to, such as <kbd>Ctrl</kbd>+<kbd>C</kbd> for *Copy*, <kbd>Ctrl</kbd>+<kbd>V</kbd> for *Paste* and <kbd>Ctrl</kbd>+<kbd>A</kbd> for *Select All*.
 
 To do this, navigate to `File > Setup > Keyboard Layout` and select `cua`.
 
