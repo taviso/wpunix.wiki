@@ -62,36 +62,57 @@ This is a table of some of the standard WordPerfect UNIX keyboard bindings.
 | <kbd>Ctrl</kbd>+<kbd>F9</kbd>  | Merge/Sort
 | <kbd>Ctrl</kbd>+<kbd>F10</kbd> | Define Macro
 
+# Alternative Layouts
 
+## Cua
 
+| Key                            | Meaning
+|--------------------------------|-------------------
+| <kbd>Ctrl</kbd>+<kbd>A</kbd>   | Select All
+| <kbd>Ctrl</kbd>+<kbd>C</kbd>   | Copy
+| <kbd>Ctrl</kbd>+<kbd>V</kbd>   | Paste
+| <kbd>Ctrl</kbd>+<kbd>X</kbd>   | Cut
+| <kbd>Ctrl</kbd>+<kbd>B</kbd>   | Bold
+| <kbd>Ctrl</kbd>+<kbd>F</kbd>   | Find
+| <kbd>Ctrl</kbd>+<kbd>S</kbd>   | Save
+| <kbd>Ctrl</kbd>+<kbd>P</kbd>   | Print
+| <kbd>Ctrl</kbd>+<kbd>U</kbd>   | Underline
+| <kbd>Ctrl</kbd>+<kbd>W</kbd>   | Delete Word
+| <kbd>Ctrl</kbd>+<kbd>Z</kbd>   | Undo
+| <kbd>Shift</kbd>+<kbd>←</kbd>  | Select Character Left
+| <kbd>Shift</kbd>+<kbd>→</kbd>  | Select Character Right
+| <kbd>Shift</kbd>+<kbd>↑</kbd>  | Select Line Up
+| <kbd>Shift</kbd>+<kbd>↓</kbd>  | Select Line Down
+| <kbd>Shift</kbd>+<kbd>End</kbd>| Select to End of Line
+| <kbd>Shift</kbd>+<kbd>Home</kbd>| Select to Start of Line
+| <kbd>Alt</kbd>+<kbd>F</kbd>    | Open File Menu (also other menu characters)
 
+## Enhanced
+## Equation
 
+The equation keyboard can help entering common math symbols into the equation editor.
 
+| Key                            | Meaning
+|--------------------------------|-------------------
+| <kbd>Alt</kbd>+<kbd>A</kbd>    | alpha `α`
+| <kbd>Alt</kbd>+<kbd>B</kbd>    | beta `β`
+| <kbd>Alt</kbd>+<kbd>C</kbd>    | Congruent
+| <kbd>Alt</kbd>+<kbd>D</kbd>    | delta `δ`
+| <kbd>Alt</kbd>+<kbd>E</kbd>    | epsilon `ε`
+| <kbd>Alt</kbd>+<kbd>F</kbd>    | phi `ϕ`
+| <kbd>Alt</kbd>+<kbd>G</kbd>    | gamma `γ`
+| <kbd>Alt</kbd>+<kbd>I</kbd>    | Infinity
+| <kbd>Alt</kbd>+<kbd>J</kbd>    | Less Than or Equal To
+| <kbd>Alt</kbd>+<kbd>K</kbd>    | Greater Than or Equal To
+| <kbd>Alt</kbd>+<kbd>L</kbd>    | Line
+| <kbd>Alt</kbd>+<kbd>M</kbd>    | mu `μ`
+| <kbd>Alt</kbd>+<kbd>N</kbd>    | eta `η`
+| <kbd>Alt</kbd>+<kbd>O</kbd>    | omega `ω`
+| <kbd>Alt</kbd>+<kbd>P</kbd>    | pi `π`
+| <kbd>Alt</kbd>+<kbd>Q</kbd>    | Similar or Equal To
+| <kbd>Alt</kbd>+<kbd>S</kbd>    | sigma `σ`
+| <kbd>Alt</kbd>+<kbd>T</kbd>    | theta `θ`
+| <kbd>Alt</kbd>+<kbd>Y</kbd>    | lambda `λ`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+FIXME
 
