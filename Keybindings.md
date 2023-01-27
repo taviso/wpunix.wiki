@@ -66,6 +66,8 @@ This is a table of some of the standard WordPerfect UNIX keyboard bindings.
 
 ## Cua
 
+The Common User Access layout uses key bindings that may already be familiar to users.
+
 | Key                            | Meaning
 |--------------------------------|-------------------
 | <kbd>Ctrl</kbd>+<kbd>A</kbd>   | Select All
