@@ -75,3 +75,9 @@ To do this, press <kbd>Alt</kbd>+<kbd>F10</kbd> and enter `pdfmark`.
 You can insert a code that names the current location in the output PDF, and then link to that location from anywhere else in the document.
 
 > Note: This feature is experimental, please report any issues!
+
+##### WordPerfect Magazine
+
+In the 1990s, WordPerfect published a monthly magazine with tips and advice for using WordPerfect. Lot's of the advice is still relevant to WordPerfect UNIX today.
+
+The full archive is available [online](https://archive.org/details/WordPerfectMagazine-1990.01).
