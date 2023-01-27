@@ -90,6 +90,7 @@ The Common User Access layout uses key bindings that may already be familiar to 
 | <kbd>Alt</kbd>+<kbd>F</kbd>    | Open File Menu (also other menu characters)
 
 ## Enhanced
+
 ## Equation
 
 The equation keyboard can help entering common math symbols into the equation editor.
@@ -117,4 +118,8 @@ The equation keyboard can help entering common math symbols into the equation ed
 | <kbd>Alt</kbd>+<kbd>Y</kbd>    | lambda `λ`
 
 FIXME
+
+## Shortcut
+
+## Macros
 
