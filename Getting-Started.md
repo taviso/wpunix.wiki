@@ -34,6 +34,18 @@ If you plan to create macros or rebind keys, you will also want to set your macr
 
 ![setup](https://user-images.githubusercontent.com/123814/184523110-8b4854d2-d965-4c57-921e-336d98022303.png)
 
+## Keyboard Layout
+
+You can bind keys in WordPerfect to almost any function, or even macros.
+
+If you've never used WordPerfect before, you might prefer to start with the `cua` layout. The `cua` layout uses some shortcuts you might already be used to, such as <kbd>Ctrl</kbd>+<kbd>C</kbd> for *Copy*, <kbd>Ctrl</kbd>+<kbd>V</kbd> for *Paste* and <kbd>Ctrl</kbd>+<kbd>A</kbd> for *Select All*.
+
+> Tip: CUA stands for *Common User Access*, an IBM [standard](https://en.wikipedia.org/wiki/Common_User_Access) that defined many of the keyboard shortcuts we use today!
+
+To do this, navigate to `File > Setup > Keyboard Layout` and select `cua`.
+
+If you don't see `cua` listed, it's possible you changed your *Keyboard/Macro Files* location. You can copy `/opt/wp80/wpmacros/cua.wpk` to your macros directory, then try again.
+
 ## Printing
 
 The easiest way to print documents is to use the included GhostScript driver.
