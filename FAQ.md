@@ -41,9 +41,11 @@ XTerm*vt100.translations: #override            \n\
 
 #### Q. I have created two columns but cannot move between them?
 
-To move between columns press <kbd>Ctrl</kbd>+<kbd>Home</kbd>, followed by the direction of the column you want to move to.
+To move between columns press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>←</kbd> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>→</kbd>.
 
-If that doesn't work, the column might not exist yet. Insert a hard page break in the first column to force the next column to be created, <kbd>Alt</kbd>+<kbd>Enter</kbd>. You can always remove the break later if necessary, using *Reveal Codes* to find it.
+Alternatively, you can use <kbd>Ctrl</kbd>+<kbd>Home</kbd> followed by the direction of the column you want to move to.
+
+If that still doesn't work, the column might not exist yet. Insert a hard page break in the first column to force the next column to be created, <kbd>Alt</kbd>+<kbd>Enter</kbd>. You can always remove the break later if necessary, using *Reveal Codes* to find it.
 
 #### Q. How do I enable graphical Print Previews, or the graphical Equation Editor?
 
