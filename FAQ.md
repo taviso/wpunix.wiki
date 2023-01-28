@@ -234,7 +234,7 @@ If you specify an *absolute* filename, WordPerfect will try to open that filenam
 
 For example, `wp /mnt/share/document.wp` will open `/mnt/share/document.wp`.
 
-If you want to open a filename in the current working directory, you can specify `$PWD/document.wp` or `/proc/self/cwd/document.wp`.
+If you want to open a filename in the current working directory, you can specify `$PWD/document.wp` or `$(realpath document.wp)`.
 
 You could set your *Documents* directory to `/proc/self/cwd` if you don't like this behaviour.
 
