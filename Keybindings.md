@@ -74,6 +74,7 @@ The Common User Access layout uses key bindings that may already be familiar to 
 | <kbd>Ctrl</kbd>+<kbd>C</kbd>   | Copy
 | <kbd>Ctrl</kbd>+<kbd>V</kbd>   | Paste
 | <kbd>Ctrl</kbd>+<kbd>X</kbd>   | Cut
+| <kbd>Ctrl</kbd>+<kbd>N</kbd>   | New Document
 | <kbd>Ctrl</kbd>+<kbd>B</kbd>   | Bold
 | <kbd>Ctrl</kbd>+<kbd>F</kbd>   | Find
 | <kbd>Ctrl</kbd>+<kbd>S</kbd>   | Save
