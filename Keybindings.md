@@ -88,7 +88,7 @@ The Common User Access layout uses key bindings that may already be familiar to 
 | <kbd>Shift</kbd>+<kbd>↓</kbd>  | Select Line Down
 | <kbd>Shift</kbd>+<kbd>End</kbd>| Select to End of Line
 | <kbd>Shift</kbd>+<kbd>Home</kbd>| Select to Start of Line
-| <kbd>Alt</kbd>+<kbd>F</kbd>    | Open File Menu (also other menu characters)
+| <kbd>Alt</kbd>+...             | Menu Accelerators
 
 ## Enhanced
 
