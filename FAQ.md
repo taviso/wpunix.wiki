@@ -8,7 +8,7 @@ Vim and Emacs are powerful *Text Editors*, WordPerfect is a *Word Processor*. Th
 
 There is brief a video demonstrating this [here](https://www.youtube.com/watch?v=K1h9qwBylAg).
 
-##### LaTeX / LyX
+##### LaTeX
 
 LaTeX is a *Typesetting System*, not a *Word Processor*. [Quoting](https://www.latex-project.org/about/) the LaTeX authors:
 
@@ -217,6 +217,26 @@ The file is in use, so `wp` opened it read only. This means that either you or a
 WordPerfect uses advisory locks, see `flock(2)`. You can use the standard utility `lslocks` to see who holds the lock.
 
 If you don't like this feature, it can be disabled by running `touch /opt/wp80/shlib10/.WP.NO_FLOCK` as root. 
+
+#### Q. How do I specify a filename to open on the commandline?
+
+WordPerfect works a little differently to other UNIX applications, it assumes you want to manage all your documents in a central directory.
+
+To choose that directory, navigate to `File > Setup > Location of Files > Documents`.
+
+You can also choose whether you prefer file extensions or not, `File > Setup > Initial Settings > Save/Retrieve with .wp Extension`.
+
+If you specify a *relative* filename on the command line, WordPerfect will look for a file relative to your *Documents* directory.
+
+For example, `wp document.wp` will open `/home/user/Documents/document.wp`, it doesn't matter what your current working directory is.
+
+If you specify an *absolute* filename, WordPerfect will try to open that filename, an *absolute* filename **must** begin with an `/`.
+
+For example, `wp /mnt/share/document.wp` will open `/mnt/share/document.wp`.
+
+If you want to open a filename in the current working directory, you can specify `$PWD/document.wp` or `/proc/self/cwd/document.wp`.
+
+You could set your *Documents* directory to `/proc/self/cwd` if you don't like this behaviour.
 
 
 
