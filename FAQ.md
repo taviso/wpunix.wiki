@@ -224,20 +224,16 @@ WordPerfect works a little differently to other UNIX applications, it assumes yo
 
 To choose that directory, navigate to `File > Setup > Location of Files > Documents`.
 
-You can also choose whether you prefer file extensions or not, `File > Setup > Initial Settings > Save/Retrieve with .wp Extension`.
+> Note: You can also choose whether you prefer file extensions or not, `File > Setup > Initial Settings > Save/Retrieve with .wp Extension`.
 
-If you specify a *relative* filename on the command line, WordPerfect will look for a file relative to your *Documents* directory.
+- If you specify a *relative* filename on the command line, WordPerfect will look for a file *relative* to your *Documents* directory.
+- If you specify an *absolute* filename, WordPerfect will try to open that exact filename.
 
-For example, `wp document.wp` will open `/home/user/Documents/document.wp`, it doesn't matter what your current working directory is.
+> Note: An *absolute* filename **must** begin with an `/`.
 
-If you specify an *absolute* filename, WordPerfect will try to open that filename, an *absolute* filename **must** begin with an `/`.
+The main source of confusion is when you want to open a file in the working directory, and try `wp ./file.wp`. That is
+a *relative* filename, so WordPerfect will try to open `/home/user/Documents/./file.wp`.
 
-For example, `wp /mnt/share/document.wp` will open `/mnt/share/document.wp`.
-
-If you want to open a filename in the current working directory, you can specify `$PWD/document.wp` or `$(realpath document.wp)`.
+Instead, you should specify `$PWD/document.wp`.
 
 You could set your *Documents* directory to `/proc/self/cwd` if you don't like this behaviour.
-
-
-
-
