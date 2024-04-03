@@ -26,7 +26,7 @@ These are graphical Word Processors that cannot work in a terminal. WordPerfect 
 
 #### Q. How do I insert a hard page break?
 
-Try <kbd>Alt</kbd>+<kbd>Enter</kbd>, or if that keybinding is reserved on your system try <kbd>Esc</kbd>+<kbd>Enter</kbd>.
+Try <kbd>Alt</kbd>+<kbd>Enter</kbd>, or if that keybinding is reserved on your system try <kbd>Esc</kbd>,<kbd>Enter</kbd>.
 
 You can also select `Layout > Align > Hard Page` from the menu.
 
