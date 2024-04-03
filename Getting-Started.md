@@ -2,7 +2,7 @@ This page is a quick start guide for using WordPerfect for UNIX.
 
 # Basics
 
-The first thing you need to know is the menu is opened with <kbd>Esc</kbd>+<kbd>=</kbd>.
+The first thing you need to know is the menu is opened with <kbd>Esc</kbd>,<kbd>=</kbd>.
 
 This highlights the menu bar, and you can select the option you want with <kbd>←</kbd> and <kbd>→</kbd>. Alternatively, you can press the highlighted letter of the menu you want.
 
@@ -10,7 +10,7 @@ The function keys always have the same meaning throughout WordPerfect. The most 
 
 There is a full list of [[Keybindings]], but you don't have to learn them all now!
 
-> Tip: You can use <kbd>Alt</kbd>+<kbd>=</kbd> and <kbd>Esc</kbd>+<kbd>=</kbd> interchangeably.
+> Tip: You can use <kbd>Alt</kbd>+<kbd>=</kbd> and <kbd>Esc</kbd>,<kbd>=</kbd> interchangeably.
 
 ![menu](https://user-images.githubusercontent.com/123814/184524062-9245f81e-9e3e-4b70-92b8-f18333d024be.png)
 
@@ -24,7 +24,7 @@ You can press the <kbd>F3</kbd> key at any time to open the online help. This wo
 
 Before writing your first document, you should configure where WordPerfect will save your files.
 
-Press <kbd>Esc</kbd>+<kbd>=</kbd>, then navigate to `File > Setup > Location of Files`.
+Press <kbd>Esc</kbd>,<kbd>=</kbd>, then navigate to `File > Setup > Location of Files`.
 
 Press <kbd>7</kbd>, and choose where you would like your documents saved.
 
@@ -50,7 +50,7 @@ If you don't see `cua` listed, it's possible you changed your *Keyboard/Macro Fi
 
 The easiest way to print documents is to use the included GhostScript driver.
 
-To enable this, press <kbd>Esc</kbd>+<kbd>=</kbd>, then navigate to `Print > Select Printer`.
+To enable this, press <kbd>Esc</kbd>,<kbd>=</kbd>, then navigate to `Print > Select Printer`.
 
 Press <kbd>2</kbd> to add a printer, and select `GhostScript` from the list.
 
