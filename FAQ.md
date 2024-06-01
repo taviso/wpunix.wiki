@@ -242,7 +242,7 @@ You could set your *Documents* directory to `/proc/self/cwd` if you don't like t
 
 #### Q. I clicked in the Reveal Codes window and my document disappeared!
 
-That is an alternate shortcut for `Switch`, so you switched to another document window.
+Don't worry, your document is safe - you found an alternate shortcut for `Switch`, so you simply switched to another document window.
 
 You can either press <kbd>Shift</kbd>+<kbd>F3</kbd>, or click again to return to your previous document.
 
