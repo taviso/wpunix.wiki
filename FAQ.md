@@ -239,3 +239,11 @@ a *relative* filename, so WordPerfect will try to open `/home/user/Documents/./f
 Instead, you should specify `$PWD/document.wp`.
 
 You could set your *Documents* directory to `/proc/self/cwd` if you don't like this behaviour.
+
+#### Q. I clicked in the Reveal Codes window and my document disappeared!
+
+That is an alternate shortcut for `Switch`, so you switched to another document window.
+
+You can either press <key>Shift</key>+<key>F3</key>, or click again to return to your previous document.
+
+
