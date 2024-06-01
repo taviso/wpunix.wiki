@@ -244,6 +244,6 @@ You could set your *Documents* directory to `/proc/self/cwd` if you don't like t
 
 That is an alternate shortcut for `Switch`, so you switched to another document window.
 
-You can either press <key>Shift</key>+<key>F3</key>, or click again to return to your previous document.
+You can either press <kbd>Shift</kbd>+<kbd>F3</kbd>, or click again to return to your previous document.
 
 
