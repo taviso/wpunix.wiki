@@ -4,7 +4,7 @@ The number one question anyone ever asks 😃
 
 ##### Vim / Emacs
 
-Vim and Emacs are powerful *Text Editors*, WordPerfect is a *Word Processor*. The fundamental difference between these two applications is that a Word Processor understands the physical page dimensions and proportional font geometry. If you're concerned with the layout and appearance of the printed page, then a text editor is simply not the right tool for the job.
+Vim and Emacs are powerful *Text Editors*, WordPerfect is a *Word Processor*. The fundamental difference between these two applications is that a Word Processor understands the dimensions of the physical page and proportional font geometry. If you're concerned with the layout and appearance of the printed page, then a word processor is the right tool for the job.
 
 There is brief a video demonstrating this [here](https://www.youtube.com/watch?v=K1h9qwBylAg).
 
@@ -14,7 +14,7 @@ LaTeX is a *Typesetting System*, not a *Word Processor*. [Quoting](https://www.l
 
 > LaTeX is not a word processor! Instead, LaTeX encourages authors not to worry too much about the appearance of their documents but to concentrate on getting the right content.
 
-If you *are* concerned about the appearance and layout of the physical page, then you need a Word Processor.
+The primary advantage of a Word Processor over LaTeX is that you get live, interactive feedback about your document's layout and appearance after every single keystroke.
 
 ##### WordGrinder
 
