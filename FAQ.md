@@ -14,7 +14,7 @@ LaTeX is a *Typesetting System*, not a *Word Processor*. [Quoting](https://www.l
 
 > LaTeX is not a word processor! Instead, LaTeX encourages authors not to worry too much about the appearance of their documents but to concentrate on getting the right content.
 
-The primary advantage of a Word Processor over LaTeX is that you get live, interactive feedback about your document's layout and appearance after every single keystroke.
+The primary advantage of a Word Processor over LaTeX is that you get live, interactive feedback about your document's layout and appearance in your terminal after every single keystroke.
 
 ##### WordGrinder
 
