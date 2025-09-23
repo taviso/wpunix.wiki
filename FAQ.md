@@ -77,10 +77,12 @@ Perhaps you like to use bullet points, you could bind them to <kbd>Alt</kbd>+<kb
 
 1. Select `Tools > Macro > Define`.
 2. Name it `altb`, and enter `Enable Bullets` as the description.
-3. You should see `Macro Def` blinking. Enter <kbd>Esc</kbd><kbd>=</kbd><kbd>t</kbd><kbd>d</kbd><kbd>b</kbd><kbd>Enter</kbd><kbd>o</kbd><kbd>o</kbd><kbd>Enter</kbd>. *(Note: The last two keys in the sequence are lowercase letter o, not zeroes)*
+3. You should see `Macro Def` blinking. Enter <kbd>Esc</kbd><kbd>=</kbd><kbd>t</kbd><kbd>d</kbd><kbd>b</kbd><kbd>Enter</kbd><kbd>o</kbd><kbd>o</kbd><kbd>Enter</kbd>. *(Note: The <kbd>o</kbd> keys are lowercase letter o, not zeroes)*
 4. Press <kbd>Ctrl</kbd>+<kbd>F10</kbd> to end the macro.
 
 You can now turn on bullets by pressing <kbd>Alt</kbd>+<kbd>B</kbd>.
+
+> Note: To disable bullets, use `Tools > Outline > Off`.
 
 #### Q. I do not like the mouse, how do I disable it?
 
