@@ -248,4 +248,14 @@ Don't worry, your document is safe - you found an alternate shortcut for `Switch
 
 You can either press <kbd>Shift</kbd>+<kbd>F3</kbd>, or click again to return to your previous document.
 
+#### Q. Can I bind <kbd>Esc</kbd> to `Cancel`?
 
+The <kbd>Esc</kbd> key can only be used as a *leader*, meaning it begins another command.
+
+It is possible to bind the sequence <kbd>Esc</kbd>,<kbd>Esc</kbd> (that is, pressing <kbd>Esc</kbd> twice), which begins a `Repeat` operation by default. You can press <kbd>F3</kbd>,<kbd>Esc</kbd>,<kbd>Esc</kbd> to read the documentation for `Repeat`.
+
+This default behavior can be confusing, because there is no timeout between the two key presses. For example, you might press <kbd>Esc</kbd>, get distracted for a moment, and then press something else like <kbd>F1</kbd>.
+
+Because of the way terminal escape sequences work on UNIX, WordPerfect would interpret this as <kbd>Esc</kbd>,<kbd>Esc</kbd>,<kbd>O</kbd>,<kbd>P</kbd>, which means `Repeat` <kbd>O</kbd> `n` times (where `n` is the last used repeat count), then press <kbd>P</kbd>. That means you get a confusing string like `OOOOOOOOOOOOP` entered into your document, and wonder what you did.
+
+If you cannot get used to this, you could map <kbd>Esc</kbd> to `Cancel` in your terminal, you will need to bind `Repeat` to something else if you want it.
